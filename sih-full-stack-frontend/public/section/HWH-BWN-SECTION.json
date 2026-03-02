@@ -1,0 +1,3591 @@
+{
+  "nodes": [
+    {
+      "id": "ST_KTV",
+      "type": "station",
+      "code": "KTV",
+      "name": "KOTTAVALASA JN.",
+      "km": 0,
+      "panel_id": "panel_1_1",
+      "coords": {
+        "x": 0,
+        "y": 140.0
+      },
+      "platforms": [
+        {
+          "id": "KTV_P1",
+          "faces": [
+            "L1"
+          ],
+          "start_km": -0.07,
+          "end_km": 0.09,
+          "edge_coords": [
+            {
+              "x": -0.84,
+              "y": 132.0
+            },
+            {
+              "x": 1.08,
+              "y": 132.0
+            }
+          ],
+          "length_m": 260,
+          "label": "PF-1"
+        },
+        {
+          "id": "KTV_P2",
+          "faces": [
+            "T1"
+          ],
+          "start_km": -0.06,
+          "end_km": 0.1,
+          "edge_coords": [
+            {
+              "x": -0.72,
+              "y": 132.0
+            },
+            {
+              "x": 1.2,
+              "y": 132.0
+            }
+          ],
+          "length_m": 260,
+          "label": "PF-2"
+        },
+        {
+          "id": "KTV_P3",
+          "faces": [
+            "T2"
+          ],
+          "start_km": -0.05,
+          "end_km": 0.11,
+          "edge_coords": [
+            {
+              "x": -0.6,
+              "y": 132.0
+            },
+            {
+              "x": 1.32,
+              "y": 132.0
+            }
+          ],
+          "length_m": 260,
+          "label": "PF-3"
+        },
+        {
+          "id": "KTV_P4",
+          "faces": [
+            "L2"
+          ],
+          "start_km": -0.04,
+          "end_km": 0.12,
+          "edge_coords": [
+            {
+              "x": -0.48,
+              "y": 132.0
+            },
+            {
+              "x": 1.44,
+              "y": 132.0
+            }
+          ],
+          "length_m": 260,
+          "label": "PF-4"
+        },
+        {
+          "id": "KTV_P5",
+          "faces": [
+            "L2"
+          ],
+          "start_km": -0.03,
+          "end_km": 0.13,
+          "edge_coords": [
+            {
+              "x": -0.36,
+              "y": 132.0
+            },
+            {
+              "x": 1.56,
+              "y": 132.0
+            }
+          ],
+          "length_m": 260,
+          "label": "PF-5"
+        },
+        {
+          "id": "KTV_P6",
+          "faces": [
+            "L2"
+          ],
+          "start_km": -0.02,
+          "end_km": 0.14,
+          "edge_coords": [
+            {
+              "x": -0.24,
+              "y": 132.0
+            },
+            {
+              "x": 1.68,
+              "y": 132.0
+            }
+          ],
+          "length_m": 260,
+          "label": "PF-6"
+        }
+      ],
+      "properties": {
+        "estimated_platforms": 6
+      }
+    },
+    {
+      "id": "ST_KPL",
+      "type": "station",
+      "code": "KPL",
+      "name": "KANTAKAPALLE",
+      "km": 7.74,
+      "panel_id": "panel_1_1",
+      "coords": {
+        "x": 92.88,
+        "y": 147.285
+      },
+      "platforms": [
+        {
+          "id": "KPL_P1",
+          "faces": [
+            "L1"
+          ],
+          "start_km": 7.68,
+          "end_km": 7.84,
+          "edge_coords": [
+            {
+              "x": 92.16,
+              "y": 139.285
+            },
+            {
+              "x": 94.08,
+              "y": 139.285
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-1"
+        },
+        {
+          "id": "KPL_P2",
+          "faces": [
+            "T1"
+          ],
+          "start_km": 7.69,
+          "end_km": 7.85,
+          "edge_coords": [
+            {
+              "x": 92.28,
+              "y": 139.285
+            },
+            {
+              "x": 94.2,
+              "y": 139.285
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-2"
+        },
+        {
+          "id": "KPL_P3",
+          "faces": [
+            "T2"
+          ],
+          "start_km": 7.7,
+          "end_km": 7.86,
+          "edge_coords": [
+            {
+              "x": 92.4,
+              "y": 139.285
+            },
+            {
+              "x": 94.32,
+              "y": 139.285
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-3"
+        },
+        {
+          "id": "KPL_P4",
+          "faces": [
+            "L2"
+          ],
+          "start_km": 7.71,
+          "end_km": 7.87,
+          "edge_coords": [
+            {
+              "x": 92.52,
+              "y": 139.285
+            },
+            {
+              "x": 94.44,
+              "y": 139.285
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-4"
+        },
+        {
+          "id": "KPL_P5",
+          "faces": [
+            "L2"
+          ],
+          "start_km": 7.72,
+          "end_km": 7.88,
+          "edge_coords": [
+            {
+              "x": 92.64,
+              "y": 139.285
+            },
+            {
+              "x": 94.56,
+              "y": 139.285
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-5"
+        }
+      ],
+      "properties": {
+        "estimated_platforms": 5
+      }
+    },
+    {
+      "id": "ST_ALM",
+      "type": "station",
+      "code": "ALM",
+      "name": "ALAMANDA",
+      "km": 16.97,
+      "panel_id": "panel_1_2",
+      "coords": {
+        "x": 203.64,
+        "y": 151.614
+      },
+      "platforms": [
+        {
+          "id": "ALM_P1",
+          "faces": [
+            "L1"
+          ],
+          "start_km": 16.9,
+          "end_km": 17.05,
+          "edge_coords": [
+            {
+              "x": 202.8,
+              "y": 143.614
+            },
+            {
+              "x": 204.6,
+              "y": 143.614
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-1"
+        },
+        {
+          "id": "ALM_P2",
+          "faces": [
+            "T1"
+          ],
+          "start_km": 16.91,
+          "end_km": 17.06,
+          "edge_coords": [
+            {
+              "x": 202.92,
+              "y": 143.614
+            },
+            {
+              "x": 204.72,
+              "y": 143.614
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-2"
+        },
+        {
+          "id": "ALM_P3",
+          "faces": [
+            "T2"
+          ],
+          "start_km": 16.92,
+          "end_km": 17.07,
+          "edge_coords": [
+            {
+              "x": 203.04,
+              "y": 143.614
+            },
+            {
+              "x": 204.84,
+              "y": 143.614
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-3"
+        },
+        {
+          "id": "ALM_P4",
+          "faces": [
+            "L2"
+          ],
+          "start_km": 16.93,
+          "end_km": 17.08,
+          "edge_coords": [
+            {
+              "x": 203.16,
+              "y": 143.614
+            },
+            {
+              "x": 204.96,
+              "y": 143.614
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-4"
+        },
+        {
+          "id": "ALM_P5",
+          "faces": [
+            "L2"
+          ],
+          "start_km": 16.94,
+          "end_km": 17.09,
+          "edge_coords": [
+            {
+              "x": 203.28,
+              "y": 143.614
+            },
+            {
+              "x": 205.08,
+              "y": 143.614
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-5"
+        }
+      ],
+      "properties": {
+        "estimated_platforms": 5
+      }
+    },
+    {
+      "id": "ST_KUK",
+      "type": "station",
+      "code": "KUK",
+      "name": "KORU KONDA",
+      "km": 24.08,
+      "panel_id": "panel_1_2",
+      "coords": {
+        "x": 288.96,
+        "y": 122.913
+      },
+      "platforms": [
+        {
+          "id": "KUK_P1",
+          "faces": [
+            "L1"
+          ],
+          "start_km": 24.01,
+          "end_km": 24.17,
+          "edge_coords": [
+            {
+              "x": 288.12,
+              "y": 114.913
+            },
+            {
+              "x": 290.04,
+              "y": 114.913
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-1"
+        },
+        {
+          "id": "KUK_P2",
+          "faces": [
+            "T1"
+          ],
+          "start_km": 24.02,
+          "end_km": 24.18,
+          "edge_coords": [
+            {
+              "x": 288.24,
+              "y": 114.913
+            },
+            {
+              "x": 290.16,
+              "y": 114.913
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-2"
+        },
+        {
+          "id": "KUK_P3",
+          "faces": [
+            "T2"
+          ],
+          "start_km": 24.03,
+          "end_km": 24.19,
+          "edge_coords": [
+            {
+              "x": 288.36,
+              "y": 114.913
+            },
+            {
+              "x": 290.28,
+              "y": 114.913
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-3"
+        },
+        {
+          "id": "KUK_P4",
+          "faces": [
+            "L2"
+          ],
+          "start_km": 24.04,
+          "end_km": 24.2,
+          "edge_coords": [
+            {
+              "x": 288.48,
+              "y": 114.913
+            },
+            {
+              "x": 290.4,
+              "y": 114.913
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-4"
+        },
+        {
+          "id": "KUK_P5",
+          "faces": [
+            "L2"
+          ],
+          "start_km": 24.05,
+          "end_km": 24.21,
+          "edge_coords": [
+            {
+              "x": 288.6,
+              "y": 114.913
+            },
+            {
+              "x": 290.52,
+              "y": 114.913
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-5"
+        }
+      ],
+      "properties": {
+        "estimated_platforms": 5
+      }
+    },
+    {
+      "id": "ST_VZM",
+      "type": "station",
+      "code": "VZM",
+      "name": "VIZIANAGARAM JN.",
+      "km": 34.73,
+      "panel_id": "panel_1_2",
+      "coords": {
+        "x": 416.76,
+        "y": 137.297
+      },
+      "platforms": [
+        {
+          "id": "VZM_P1",
+          "faces": [
+            "L1"
+          ],
+          "start_km": 34.66,
+          "end_km": 34.82,
+          "edge_coords": [
+            {
+              "x": 415.92,
+              "y": 129.297
+            },
+            {
+              "x": 417.84,
+              "y": 129.297
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-1"
+        },
+        {
+          "id": "VZM_P2",
+          "faces": [
+            "T1"
+          ],
+          "start_km": 34.67,
+          "end_km": 34.83,
+          "edge_coords": [
+            {
+              "x": 416.04,
+              "y": 129.297
+            },
+            {
+              "x": 417.96,
+              "y": 129.297
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-2"
+        },
+        {
+          "id": "VZM_P3",
+          "faces": [
+            "T2"
+          ],
+          "start_km": 34.68,
+          "end_km": 34.84,
+          "edge_coords": [
+            {
+              "x": 416.16,
+              "y": 129.297
+            },
+            {
+              "x": 418.08,
+              "y": 129.297
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-3"
+        },
+        {
+          "id": "VZM_P4",
+          "faces": [
+            "L2"
+          ],
+          "start_km": 34.69,
+          "end_km": 34.85,
+          "edge_coords": [
+            {
+              "x": 416.28,
+              "y": 129.297
+            },
+            {
+              "x": 418.2,
+              "y": 129.297
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-4"
+        },
+        {
+          "id": "VZM_P5",
+          "faces": [
+            "L2"
+          ],
+          "start_km": 34.7,
+          "end_km": 34.86,
+          "edge_coords": [
+            {
+              "x": 416.4,
+              "y": 129.297
+            },
+            {
+              "x": 418.32,
+              "y": 129.297
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-5"
+        }
+      ],
+      "properties": {
+        "estimated_platforms": 5
+      }
+    },
+    {
+      "id": "ST_NML",
+      "type": "station",
+      "code": "NML",
+      "name": "NELLIMARLA",
+      "km": 46.47,
+      "panel_id": "panel_1_3",
+      "coords": {
+        "x": 557.64,
+        "y": 141.334
+      },
+      "platforms": [
+        {
+          "id": "NML_P1",
+          "faces": [
+            "T1"
+          ],
+          "start_km": 46.39,
+          "end_km": 46.55,
+          "edge_coords": [
+            {
+              "x": 556.68,
+              "y": 133.334
+            },
+            {
+              "x": 558.6,
+              "y": 133.334
+            }
+          ],
+          "length_m": 220,
+          "label": "PF-1"
+        },
+        {
+          "id": "NML_P2",
+          "faces": [
+            "T2"
+          ],
+          "start_km": 46.4,
+          "end_km": 46.56,
+          "edge_coords": [
+            {
+              "x": 556.8,
+              "y": 133.334
+            },
+            {
+              "x": 558.72,
+              "y": 133.334
+            }
+          ],
+          "length_m": 220,
+          "label": "PF-2"
+        }
+      ],
+      "properties": {
+        "estimated_platforms": 2
+      }
+    },
+    {
+      "id": "ST_GVI",
+      "type": "station",
+      "code": "GVI",
+      "name": "GARIVIDI",
+      "km": 58.8,
+      "panel_id": "panel_1_3",
+      "coords": {
+        "x": 705.6,
+        "y": 155.013
+      },
+      "platforms": [
+        {
+          "id": "GVI_P1",
+          "faces": [
+            "L1",
+            "T1"
+          ],
+          "start_km": 58.73,
+          "end_km": 58.89,
+          "edge_coords": [
+            {
+              "x": 704.76,
+              "y": 147.013
+            },
+            {
+              "x": 706.68,
+              "y": 147.013
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-1"
+        },
+        {
+          "id": "GVI_P2",
+          "faces": [
+            "T1",
+            "T2"
+          ],
+          "start_km": 58.74,
+          "end_km": 58.9,
+          "edge_coords": [
+            {
+              "x": 704.88,
+              "y": 147.013
+            },
+            {
+              "x": 706.8,
+              "y": 147.013
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-2"
+        },
+        {
+          "id": "GVI_P3",
+          "faces": [
+            "T2",
+            "L2"
+          ],
+          "start_km": 58.75,
+          "end_km": 58.91,
+          "edge_coords": [
+            {
+              "x": 705.0,
+              "y": 147.013
+            },
+            {
+              "x": 706.92,
+              "y": 147.013
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-3"
+        }
+      ],
+      "properties": {
+        "estimated_platforms": 3
+      }
+    },
+    {
+      "id": "ST_CPP",
+      "type": "station",
+      "code": "CPP",
+      "name": "CHIPURUPALLE",
+      "km": 65.37,
+      "panel_id": "panel_1_3",
+      "coords": {
+        "x": 784.44,
+        "y": 135.013
+      },
+      "platforms": [
+        {
+          "id": "CPP_P1",
+          "faces": [
+            "L1",
+            "T1"
+          ],
+          "start_km": 65.3,
+          "end_km": 65.46,
+          "edge_coords": [
+            {
+              "x": 783.6,
+              "y": 127.013
+            },
+            {
+              "x": 785.52,
+              "y": 127.013
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-1"
+        },
+        {
+          "id": "CPP_P2",
+          "faces": [
+            "T1",
+            "T2"
+          ],
+          "start_km": 65.31,
+          "end_km": 65.47,
+          "edge_coords": [
+            {
+              "x": 783.72,
+              "y": 127.013
+            },
+            {
+              "x": 785.64,
+              "y": 127.013
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-2"
+        },
+        {
+          "id": "CPP_P3",
+          "faces": [
+            "T2",
+            "L2"
+          ],
+          "start_km": 65.32,
+          "end_km": 65.48,
+          "edge_coords": [
+            {
+              "x": 783.84,
+              "y": 127.013
+            },
+            {
+              "x": 785.76,
+              "y": 127.013
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-3"
+        }
+      ],
+      "properties": {
+        "estimated_platforms": 3
+      }
+    },
+    {
+      "id": "ST_BTVA",
+      "type": "station",
+      "code": "BTVA",
+      "name": "BATUVA. P.H.",
+      "km": 69.8,
+      "panel_id": "panel_1_3",
+      "coords": {
+        "x": 837.6,
+        "y": 143.092
+      },
+      "platforms": [
+        {
+          "id": "BTVA_P1",
+          "faces": [
+            "T1"
+          ],
+          "start_km": 69.73,
+          "end_km": 69.89,
+          "edge_coords": [
+            {
+              "x": 836.76,
+              "y": 135.092
+            },
+            {
+              "x": 838.68,
+              "y": 135.092
+            }
+          ],
+          "length_m": 220,
+          "label": "PF-1"
+        },
+        {
+          "id": "BTVA_P2",
+          "faces": [
+            "T2"
+          ],
+          "start_km": 69.74,
+          "end_km": 69.9,
+          "edge_coords": [
+            {
+              "x": 836.88,
+              "y": 135.092
+            },
+            {
+              "x": 838.8,
+              "y": 135.092
+            }
+          ],
+          "length_m": 220,
+          "label": "PF-2"
+        }
+      ],
+      "properties": {
+        "estimated_platforms": 2
+      }
+    },
+    {
+      "id": "ST_SGDM",
+      "type": "station",
+      "code": "SGDM",
+      "name": "SIGADAM",
+      "km": 78.64,
+      "panel_id": "panel_2_1",
+      "coords": {
+        "x": 943.68,
+        "y": 139.653
+      },
+      "platforms": [
+        {
+          "id": "SGDM_P1",
+          "faces": [
+            "L1"
+          ],
+          "start_km": 78.57,
+          "end_km": 78.73,
+          "edge_coords": [
+            {
+              "x": 942.84,
+              "y": 131.653
+            },
+            {
+              "x": 944.76,
+              "y": 131.653
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-1"
+        },
+        {
+          "id": "SGDM_P2",
+          "faces": [
+            "T1"
+          ],
+          "start_km": 78.58,
+          "end_km": 78.74,
+          "edge_coords": [
+            {
+              "x": 942.96,
+              "y": 131.653
+            },
+            {
+              "x": 944.88,
+              "y": 131.653
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-2"
+        },
+        {
+          "id": "SGDM_P3",
+          "faces": [
+            "T2"
+          ],
+          "start_km": 78.59,
+          "end_km": 78.75,
+          "edge_coords": [
+            {
+              "x": 943.08,
+              "y": 131.653
+            },
+            {
+              "x": 945.0,
+              "y": 131.653
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-3"
+        },
+        {
+          "id": "SGDM_P4",
+          "faces": [
+            "L2"
+          ],
+          "start_km": 78.6,
+          "end_km": 78.76,
+          "edge_coords": [
+            {
+              "x": 943.2,
+              "y": 131.653
+            },
+            {
+              "x": 945.12,
+              "y": 131.653
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-4"
+        }
+      ],
+      "properties": {
+        "estimated_platforms": 4
+      }
+    },
+    {
+      "id": "ST_PDU",
+      "type": "station",
+      "code": "PDU",
+      "name": "PONDURU",
+      "km": 88.71,
+      "panel_id": "panel_2_1",
+      "coords": {
+        "x": 1064.52,
+        "y": 148.297
+      },
+      "platforms": [
+        {
+          "id": "PDU_P1",
+          "faces": [
+            "L1",
+            "T1"
+          ],
+          "start_km": 88.64,
+          "end_km": 88.8,
+          "edge_coords": [
+            {
+              "x": 1057.68,
+              "y": 140.297
+            },
+            {
+              "x": 1065.6,
+              "y": 140.297
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-1"
+        },
+        {
+          "id": "PDU_P2",
+          "faces": [
+            "T1",
+            "T2"
+          ],
+          "start_km": 88.65,
+          "end_km": 88.81,
+          "edge_coords": [
+            {
+              "x": 1057.8,
+              "y": 140.297
+            },
+            {
+              "x": 1065.72,
+              "y": 140.297
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-2"
+        },
+        {
+          "id": "PDU_P3",
+          "faces": [
+            "T2",
+            "L2"
+          ],
+          "start_km": 88.66,
+          "end_km": 88.82,
+          "edge_coords": [
+            {
+              "x": 1057.92,
+              "y": 140.297
+            },
+            {
+              "x": 1065.84,
+              "y": 140.297
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-3"
+        }
+      ],
+      "properties": {
+        "estimated_platforms": 3
+      }
+    },
+    {
+      "id": "ST_DUSI",
+      "type": "station",
+      "code": "DUSI",
+      "name": "DUSI",
+      "km": 97.53,
+      "panel_id": "panel_2_1",
+      "coords": {
+        "x": 1170.36,
+        "y": 160.411
+      },
+      "platforms": [
+        {
+          "id": "DUSI_P1",
+          "faces": [
+            "L1",
+            "T1"
+          ],
+          "start_km": 97.45,
+          "end_km": 97.61,
+          "edge_coords": [
+            {
+              "x": 1169.4,
+              "y": 152.411
+            },
+            {
+              "x": 1172.32,
+              "y": 152.411
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-1"
+        },
+        {
+          "id": "DUSI_P2",
+          "faces": [
+            "T1",
+            "T2"
+          ],
+          "start_km": 97.46,
+          "end_km": 97.62,
+          "edge_coords": [
+            {
+              "x": 1169.52,
+              "y": 152.411
+            },
+            {
+              "x": 1172.44,
+              "y": 152.411
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-2"
+        },
+        {
+          "id": "DUSI_P3",
+          "faces": [
+            "T2",
+            "L2"
+          ],
+          "start_km": 97.47,
+          "end_km": 97.63,
+          "edge_coords": [
+            {
+              "x": 1169.64,
+              "y": 152.411
+            },
+            {
+              "x": 1172.56,
+              "y": 152.411
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-3"
+        }
+      ],
+      "properties": {
+        "estimated_platforms": 3
+      }
+    },
+    {
+      "id": "ST_CHE",
+      "type": "station",
+      "code": "CHE",
+      "name": "SRIKAKULAM ROAD",
+      "km": 103.99,
+      "panel_id": "panel_2_2",
+      "coords": {
+        "x": 1247.88,
+        "y": 153.829
+      },
+      "platforms": [
+        {
+          "id": "CHE_P1",
+          "faces": [
+            "L1"
+          ],
+          "start_km": 103.92,
+          "end_km": 104.08,
+          "edge_coords": [
+            {
+              "x": 1247.04,
+              "y": 145.829
+            },
+            {
+              "x": 1248.96,
+              "y": 145.829
+            }
+          ],
+          "length_m": 240,
+          "label": "PF-1"
+        },
+        {
+          "id": "CHE_P2",
+          "faces": [
+            "T1"
+          ],
+          "start_km": 103.93,
+          "end_km": 104.09,
+          "edge_coords": [
+            {
+              "x": 1247.16,
+              "y": 145.829
+            },
+            {
+              "x": 1249.08,
+              "y": 145.829
+            }
+          ],
+          "length_m": 240,
+          "label": "PF-2"
+        },
+        {
+          "id": "CHE_P3",
+          "faces": [
+            "T2"
+          ],
+          "start_km": 103.94,
+          "end_km": 104.1,
+          "edge_coords": [
+            {
+              "x": 1247.28,
+              "y": 145.829
+            },
+            {
+              "x": 1249.2,
+              "y": 145.829
+            }
+          ],
+          "length_m": 240,
+          "label": "PF-3"
+        },
+        {
+          "id": "CHE_P4",
+          "faces": [
+            "L2"
+          ],
+          "start_km": 103.95,
+          "end_km": 104.11,
+          "edge_coords": [
+            {
+              "x": 1247.4,
+              "y": 145.829
+            },
+            {
+              "x": 1249.32,
+              "y": 145.829
+            }
+          ],
+          "length_m": 240,
+          "label": "PF-4"
+        }
+      ],
+      "properties": {
+        "estimated_platforms": 4
+      }
+    },
+    {
+      "id": "ST_ULM",
+      "type": "station",
+      "code": "ULM",
+      "name": "URLAM",
+      "km": 114.03,
+      "panel_id": "panel_2_3",
+      "coords": {
+        "x": 1368.36,
+        "y": 148.967
+      },
+      "platforms": [
+        {
+          "id": "ULM_P1",
+          "faces": [
+            "L1"
+          ],
+          "start_km": 113.95,
+          "end_km": 114.11,
+          "edge_coords": [
+            {
+              "x": 1367.4,
+              "y": 140.967
+            },
+            {
+              "x": 1369.32,
+              "y": 140.967
+            }
+          ],
+          "length_m": 240,
+          "label": "PF-1"
+        },
+        {
+          "id": "ULM_P2",
+          "faces": [
+            "T1"
+          ],
+          "start_km": 113.96,
+          "end_km": 114.12,
+          "edge_coords": [
+            {
+              "x": 1367.52,
+              "y": 140.967
+            },
+            {
+              "x": 1369.44,
+              "y": 140.967
+            }
+          ],
+          "length_m": 240,
+          "label": "PF-2"
+        },
+        {
+          "id": "ULM_P3",
+          "faces": [
+            "T2"
+          ],
+          "start_km": 113.97,
+          "end_km": 114.13,
+          "edge_coords": [
+            {
+              "x": 1367.64,
+              "y": 140.967
+            },
+            {
+              "x": 1369.56,
+              "y": 140.967
+            }
+          ],
+          "length_m": 240,
+          "label": "PF-3"
+        },
+        {
+          "id": "ULM_P4",
+          "faces": [
+            "L2"
+          ],
+          "start_km": 113.98,
+          "end_km": 114.14,
+          "edge_coords": [
+            {
+              "x": 1367.76,
+              "y": 140.967
+            },
+            {
+              "x": 1369.68,
+              "y": 140.967
+            }
+          ],
+          "length_m": 240,
+          "label": "PF-4"
+        }
+      ],
+      "properties": {
+        "estimated_platforms": 4
+      }
+    },
+    {
+      "id": "ST_TIU",
+      "type": "station",
+      "code": "TIU",
+      "name": "TILARU",
+      "km": 123.66,
+      "panel_id": "panel_2_3",
+      "coords": {
+        "x": 1483.92,
+        "y": 137.612
+      },
+      "platforms": [
+        {
+          "id": "TIU_P1",
+          "faces": [
+            "L1"
+          ],
+          "start_km": 123.59,
+          "end_km": 123.75,
+          "edge_coords": [
+            {
+              "x": 1483.08,
+              "y": 129.612
+            },
+            {
+              "x": 1484.98,
+              "y": 129.612
+            }
+          ],
+          "length_m": 240,
+          "label": "PF-1"
+        },
+        {
+          "id": "TIU_P2",
+          "faces": [
+            "T1"
+          ],
+          "start_km": 123.6,
+          "end_km": 123.76,
+          "edge_coords": [
+            {
+              "x": 1483.2,
+              "y": 129.612
+            },
+            {
+              "x": 1485.12,
+              "y": 129.612
+            }
+          ],
+          "length_m": 240,
+          "label": "PF-2"
+        },
+        {
+          "id": "TIU_P3",
+          "faces": [
+            "T2"
+          ],
+          "start_km": 123.61,
+          "end_km": 123.77,
+          "edge_coords": [
+            {
+              "x": 1483.32,
+              "y": 129.612
+            },
+            {
+              "x": 1485.24,
+              "y": 129.612
+            }
+          ],
+          "length_m": 240,
+          "label": "PF-3"
+        },
+        {
+          "id": "TIU_P4",
+          "faces": [
+            "L2"
+          ],
+          "start_km": 123.62,
+          "end_km": 123.78,
+          "edge_coords": [
+            {
+              "x": 1483.44,
+              "y": 129.612
+            },
+            {
+              "x": 1485.36,
+              "y": 129.612
+            }
+          ],
+          "length_m": 240,
+          "label": "PF-4"
+        }
+      ],
+      "properties": {
+        "estimated_platforms": 4
+      }
+    },
+    {
+      "id": "ST_HCM",
+      "type": "station",
+      "code": "HCM",
+      "name": "HARISCHANDRAPURAM",
+      "km": 129.09,
+      "panel_id": "panel_2_3",
+      "coords": {
+        "x": 1549.08,
+        "y": 128.967
+      },
+      "platforms": [
+        {
+          "id": "HCM_P1",
+          "faces": [
+            "T1"
+          ],
+          "start_km": 129.01,
+          "end_km": 129.17,
+          "edge_coords": [
+            {
+              "x": 1548.12,
+              "y": 120.967
+            },
+            {
+              "x": 1549.92,
+              "y": 120.967
+            }
+          ],
+          "length_m": 220,
+          "label": "PF-1"
+        },
+        {
+          "id": "HCM_P2",
+          "faces": [
+            "T2"
+          ],
+          "start_km": 129.02,
+          "end_km": 129.18,
+          "edge_coords": [
+            {
+              "x": 1548.24,
+              "y": 120.967
+            },
+            {
+              "x": 1550.08,
+              "y": 120.967
+            }
+          ],
+          "length_m": 220,
+          "label": "PF-2"
+        }
+      ],
+      "properties": {
+        "estimated_platforms": 2
+      }
+    },
+    {
+      "id": "ST_KBM",
+      "type": "station",
+      "code": "KBM",
+      "name": "KOTABOMMALI",
+      "km": 137.38,
+      "panel_id": "panel_2_4",
+      "coords": {
+        "x": 1648.56,
+        "y": 148.297
+      },
+      "platforms": [
+        {
+          "id": "KBM_P1",
+          "faces": [
+            "L1",
+            "T1"
+          ],
+          "start_km": 137.3,
+          "end_km": 137.46,
+          "edge_coords": [
+            {
+              "x": 1647.6,
+              "y": 140.297
+            },
+            {
+              "x": 1649.52,
+              "y": 140.297
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-1"
+        },
+        {
+          "id": "KBM_P2",
+          "faces": [
+            "T1",
+            "T2"
+          ],
+          "start_km": 137.31,
+          "end_km": 137.47,
+          "edge_coords": [
+            {
+              "x": 1647.72,
+              "y": 140.297
+            },
+            {
+              "x": 1649.64,
+              "y": 140.297
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-2"
+        },
+        {
+          "id": "KBM_P3",
+          "faces": [
+            "T2",
+            "L2"
+          ],
+          "start_km": 137.32,
+          "end_km": 137.48,
+          "edge_coords": [
+            {
+              "x": 1647.84,
+              "y": 140.297
+            },
+            {
+              "x": 1649.76,
+              "y": 140.297
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-3"
+        }
+      ],
+      "properties": {
+        "estimated_platforms": 3
+      }
+    },
+    {
+      "id": "ST_DGB",
+      "type": "station",
+      "code": "DGB",
+      "name": "DANDU GOPALAPURAM HALT",
+      "km": 145.36,
+      "panel_id": "panel_2_4",
+      "coords": {
+        "x": 1744.32,
+        "y": 140.411
+      },
+      "platforms": [
+        {
+          "id": "DGB_P1",
+          "faces": [
+            "T1"
+          ],
+          "start_km": 145.28,
+          "end_km": 145.44,
+          "edge_coords": [
+            {
+              "x": 1743.36,
+              "y": 132.411
+            },
+            {
+              "x": 1745.28,
+              "y": 132.411
+            }
+          ],
+          "length_m": 220,
+          "label": "PF-1"
+        },
+        {
+          "id": "DGB_P2",
+          "faces": [
+            "T2"
+          ],
+          "start_km": 145.29,
+          "end_km": 145.45,
+          "edge_coords": [
+            {
+              "x": 1743.48,
+              "y": 132.411
+            },
+            {
+              "x": 1745.4,
+              "y": 132.411
+            }
+          ],
+          "length_m": 220,
+          "label": "PF-2"
+        }
+      ],
+      "properties": {
+        "estimated_platforms": 2
+      }
+    },
+    {
+      "id": "ST_NWP",
+      "type": "station",
+      "code": "NWP",
+      "name": "NAUPADA JN.",
+      "km": 151.3,
+      "panel_id": "panel_2_4",
+      "coords": {
+        "x": 1815.6,
+        "y": 151.013
+      },
+      "platforms": [
+        {
+          "id": "NWP_P1",
+          "faces": [
+            "L1",
+            "T1"
+          ],
+          "start_km": 151.22,
+          "end_km": 151.38,
+          "edge_coords": [
+            {
+              "x": 1814.64,
+              "y": 143.013
+            },
+            {
+              "x": 1816.56,
+              "y": 143.013
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-1"
+        },
+        {
+          "id": "NWP_P2",
+          "faces": [
+            "T1",
+            "T2"
+          ],
+          "start_km": 151.23,
+          "end_km": 151.39,
+          "edge_coords": [
+            {
+              "x": 1814.76,
+              "y": 143.013
+            },
+            {
+              "x": 1816.68,
+              "y": 143.013
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-2"
+        },
+        {
+          "id": "NWP_P3",
+          "faces": [
+            "T2",
+            "L2"
+          ],
+          "start_km": 151.24,
+          "end_km": 151.4,
+          "edge_coords": [
+            {
+              "x": 1814.88,
+              "y": 143.013
+            },
+            {
+              "x": 1816.8,
+              "y": 143.013
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-3"
+        }
+      ],
+      "properties": {
+        "estimated_platforms": 3
+      }
+    },
+    {
+      "id": "ST_RMZ",
+      "type": "station",
+      "code": "RMZ",
+      "name": "ROUTHPURAM HALT",
+      "km": 158.31,
+      "panel_id": "panel_2_4",
+      "coords": {
+        "x": 1899.72,
+        "y": 136.411
+      },
+      "platforms": [
+        {
+          "id": "RMZ_P1",
+          "faces": [
+            "T1"
+          ],
+          "start_km": 158.23,
+          "end_km": 158.39,
+          "edge_coords": [
+            {
+              "x": 1898.76,
+              "y": 128.411
+            },
+            {
+              "x": 1900.68,
+              "y": 128.411
+            }
+          ],
+          "length_m": 220,
+          "label": "PF-1"
+        },
+        {
+          "id": "RMZ_P2",
+          "faces": [
+            "T2"
+          ],
+          "start_km": 158.24,
+          "end_km": 158.4,
+          "edge_coords": [
+            {
+              "x": 1898.88,
+              "y": 128.411
+            },
+            {
+              "x": 1900.8,
+              "y": 128.411
+            }
+          ],
+          "length_m": 220,
+          "label": "PF-2"
+        }
+      ],
+      "properties": {
+        "estimated_platforms": 2
+      }
+    },
+    {
+      "id": "ST_PUN",
+      "type": "station",
+      "code": "PUN",
+      "name": "PUNDI",
+      "km": 164.54,
+      "panel_id": "panel_2_5",
+      "coords": {
+        "x": 1974.48,
+        "y": 140.411
+      },
+      "platforms": [
+        {
+          "id": "PUN_P1",
+          "faces": [
+            "L1",
+            "T1"
+          ],
+          "start_km": 164.46,
+          "end_km": 164.62,
+          "edge_coords": [
+            {
+              "x": 1973.52,
+              "y": 132.411
+            },
+            {
+              "x": 1975.44,
+              "y": 132.411
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-1"
+        },
+        {
+          "id": "PUN_P2",
+          "faces": [
+            "T1",
+            "T2"
+          ],
+          "start_km": 164.47,
+          "end_km": 164.63,
+          "edge_coords": [
+            {
+              "x": 1973.64,
+              "y": 132.411
+            },
+            {
+              "x": 1975.56,
+              "y": 132.411
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-2"
+        },
+        {
+          "id": "PUN_P3",
+          "faces": [
+            "T2",
+            "L2"
+          ],
+          "start_km": 164.48,
+          "end_km": 164.64,
+          "edge_coords": [
+            {
+              "x": 1973.76,
+              "y": 132.411
+            },
+            {
+              "x": 1975.68,
+              "y": 132.411
+            }
+          ],
+          "length_m": 230,
+          "label": "PF-3"
+        }
+      ],
+      "properties": {
+        "estimated_platforms": 3
+      }
+    },
+    {
+      "id": "ST_PSA",
+      "type": "station",
+      "code": "PSA",
+      "name": "PALASA",
+      "km": 176.83,
+      "panel_id": "panel_2_5",
+      "coords": {
+        "x": 2121.96,
+        "y": 128.967
+      },
+      "platforms": [
+        {
+          "id": "PSA_P1",
+          "faces": [
+            "L1"
+          ],
+          "start_km": 176.75,
+          "end_km": 176.91,
+          "edge_coords": [
+            {
+              "x": 2121.0,
+              "y": 120.967
+            },
+            {
+              "x": 2122.92,
+              "y": 120.967
+            }
+          ],
+          "length_m": 240,
+          "label": "PF-1"
+        },
+        {
+          "id": "PSA_P2",
+          "faces": [
+            "T1"
+          ],
+          "start_km": 176.76,
+          "end_km": 176.92,
+          "edge_coords": [
+            {
+              "x": 2121.12,
+              "y": 120.967
+            },
+            {
+              "x": 2122.96,
+              "y": 120.967
+            }
+          ],
+          "length_m": 240,
+          "label": "PF-2"
+        },
+        {
+          "id": "PSA_P3",
+          "faces": [
+            "T2"
+          ],
+          "start_km": 176.77,
+          "end_km": 176.93,
+          "edge_coords": [
+            {
+              "x": 2121.24,
+              "y": 120.967
+            },
+            {
+              "x": 2123.04,
+              "y": 120.967
+            }
+          ],
+          "length_m": 240,
+          "label": "PF-3"
+        },
+        {
+          "id": "PSA_P4",
+          "faces": [
+            "L2"
+          ],
+          "start_km": 176.78,
+          "end_km": 176.94,
+          "edge_coords": [
+            {
+              "x": 2121.36,
+              "y": 120.967
+            },
+            {
+              "x": 2123.12,
+              "y": 120.967
+            }
+          ],
+          "length_m": 240,
+          "label": "PF-4"
+        }
+      ],
+      "properties": {
+        "estimated_platforms": 4
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "E_KTV_KPL_L1",
+      "from": "ST_KTV",
+      "to": "ST_KPL",
+      "track_id": "L1",
+      "geometry": {
+        "polyline": [
+          [
+            0,
+            0
+          ],
+          [
+            7.74,
+            0
+          ]
+        ]
+      },
+      "length_km": 7.74
+    },
+    {
+      "id": "E_KTV_KPL_T1",
+      "from": "ST_KTV",
+      "to": "ST_KPL",
+      "track_id": "T1",
+      "geometry": {
+        "polyline": [
+          [
+            0,
+            0
+          ],
+          [
+            7.74,
+            0
+          ]
+        ]
+      },
+      "length_km": 7.74
+    },
+    {
+      "id": "E_KTV_KPL_T2",
+      "from": "ST_KTV",
+      "to": "ST_KPL",
+      "track_id": "T2",
+      "geometry": {
+        "polyline": [
+          [
+            0,
+            0
+          ],
+          [
+            7.74,
+            0
+          ]
+        ]
+      },
+      "length_km": 7.74
+    },
+    {
+      "id": "E_KTV_KPL_L2",
+      "from": "ST_KTV",
+      "to": "ST_KPL",
+      "track_id": "L2",
+      "geometry": {
+        "polyline": [
+          [
+            0,
+            0
+          ],
+          [
+            7.74,
+            0
+          ]
+        ]
+      },
+      "length_km": 7.74
+    },
+    {
+      "id": "E_KPL_ALM_L1",
+      "from": "ST_KPL",
+      "to": "ST_ALM",
+      "track_id": "L1",
+      "geometry": {
+        "polyline": [
+          [
+            7.74,
+            0
+          ],
+          [
+            16.97,
+            0
+          ]
+        ]
+      },
+      "length_km": 9.23
+    },
+    {
+      "id": "E_KPL_ALM_T1",
+      "from": "ST_KPL",
+      "to": "ST_ALM",
+      "track_id": "T1",
+      "geometry": {
+        "polyline": [
+          [
+            7.74,
+            0
+          ],
+          [
+            16.97,
+            0
+          ]
+        ]
+      },
+      "length_km": 9.23
+    },
+    {
+      "id": "E_KPL_ALM_T2",
+      "from": "ST_KPL",
+      "to": "ST_ALM",
+      "track_id": "T2",
+      "geometry": {
+        "polyline": [
+          [
+            7.74,
+            0
+          ],
+          [
+            16.97,
+            0
+          ]
+        ]
+      },
+      "length_km": 9.23
+    },
+    {
+      "id": "E_KPL_ALM_L2",
+      "from": "ST_KPL",
+      "to": "ST_ALM",
+      "track_id": "L2",
+      "geometry": {
+        "polyline": [
+          [
+            7.74,
+            0
+          ],
+          [
+            16.97,
+            0
+          ]
+        ]
+      },
+      "length_km": 9.23
+    },
+    {
+      "id": "E_ALM_KUK_L1",
+      "from": "ST_ALM",
+      "to": "ST_KUK",
+      "track_id": "L1",
+      "geometry": {
+        "polyline": [
+          [
+            16.97,
+            0
+          ],
+          [
+            24.08,
+            0
+          ]
+        ]
+      },
+      "length_km": 7.11
+    },
+    {
+      "id": "E_ALM_KUK_T1",
+      "from": "ST_ALM",
+      "to": "ST_KUK",
+      "track_id": "T1",
+      "geometry": {
+        "polyline": [
+          [
+            16.97,
+            0
+          ],
+          [
+            24.08,
+            0
+          ]
+        ]
+      },
+      "length_km": 7.11
+    },
+    {
+      "id": "E_ALM_KUK_T2",
+      "from": "ST_ALM",
+      "to": "ST_KUK",
+      "track_id": "T2",
+      "geometry": {
+        "polyline": [
+          [
+            16.97,
+            0
+          ],
+          [
+            24.08,
+            0
+          ]
+        ]
+      },
+      "length_km": 7.11
+    },
+    {
+      "id": "E_ALM_KUK_L2",
+      "from": "ST_ALM",
+      "to": "ST_KUK",
+      "track_id": "L2",
+      "geometry": {
+        "polyline": [
+          [
+            16.97,
+            0
+          ],
+          [
+            24.08,
+            0
+          ]
+        ]
+      },
+      "length_km": 7.11
+    },
+    {
+      "id": "E_KUK_VZM_L1",
+      "from": "ST_KUK",
+      "to": "ST_VZM",
+      "track_id": "L1",
+      "geometry": {
+        "polyline": [
+          [
+            24.08,
+            0
+          ],
+          [
+            34.73,
+            0
+          ]
+        ]
+      },
+      "length_km": 10.65
+    },
+    {
+      "id": "E_KUK_VZM_T1",
+      "from": "ST_KUK",
+      "to": "ST_VZM",
+      "track_id": "T1",
+      "geometry": {
+        "polyline": [
+          [
+            24.08,
+            0
+          ],
+          [
+            34.73,
+            0
+          ]
+        ]
+      },
+      "length_km": 10.65
+    },
+    {
+      "id": "E_KUK_VZM_T2",
+      "from": "ST_KUK",
+      "to": "ST_VZM",
+      "track_id": "T2",
+      "geometry": {
+        "polyline": [
+          [
+            24.08,
+            0
+          ],
+          [
+            34.73,
+            0
+          ]
+        ]
+      },
+      "length_km": 10.65
+    },
+    {
+      "id": "E_KUK_VZM_L2",
+      "from": "ST_KUK",
+      "to": "ST_VZM",
+      "track_id": "L2",
+      "geometry": {
+        "polyline": [
+          [
+            24.08,
+            0
+          ],
+          [
+            34.73,
+            0
+          ]
+        ]
+      },
+      "length_km": 10.65
+    },
+    {
+      "id": "E_VZM_NML_L1",
+      "from": "ST_VZM",
+      "to": "ST_NML",
+      "track_id": "L1",
+      "geometry": {
+        "polyline": [
+          [
+            34.73,
+            0
+          ],
+          [
+            46.47,
+            0
+          ]
+        ]
+      },
+      "length_km": 11.74
+    },
+    {
+      "id": "E_VZM_NML_T1",
+      "from": "ST_VZM",
+      "to": "ST_NML",
+      "track_id": "T1",
+      "geometry": {
+        "polyline": [
+          [
+            34.73,
+            0
+          ],
+          [
+            46.47,
+            0
+          ]
+        ]
+      },
+      "length_km": 11.74
+    },
+    {
+      "id": "E_VZM_NML_T2",
+      "from": "ST_VZM",
+      "to": "ST_NML",
+      "track_id": "T2",
+      "geometry": {
+        "polyline": [
+          [
+            34.73,
+            0
+          ],
+          [
+            46.47,
+            0
+          ]
+        ]
+      },
+      "length_km": 11.74
+    },
+    {
+      "id": "E_VZM_NML_L2",
+      "from": "ST_VZM",
+      "to": "ST_NML",
+      "track_id": "L2",
+      "geometry": {
+        "polyline": [
+          [
+            34.73,
+            0
+          ],
+          [
+            46.47,
+            0
+          ]
+        ]
+      },
+      "length_km": 11.74
+    },
+    {
+      "id": "E_NML_GVI_L1",
+      "from": "ST_NML",
+      "to": "ST_GVI",
+      "track_id": "L1",
+      "geometry": {
+        "polyline": [
+          [
+            46.47,
+            0
+          ],
+          [
+            58.8,
+            0
+          ]
+        ]
+      },
+      "length_km": 12.33
+    },
+    {
+      "id": "E_NML_GVI_T1",
+      "from": "ST_NML",
+      "to": "ST_GVI",
+      "track_id": "T1",
+      "geometry": {
+        "polyline": [
+          [
+            46.47,
+            0
+          ],
+          [
+            58.8,
+            0
+          ]
+        ]
+      },
+      "length_km": 12.33
+    },
+    {
+      "id": "E_NML_GVI_T2",
+      "from": "ST_NML",
+      "to": "ST_GVI",
+      "track_id": "T2",
+      "geometry": {
+        "polyline": [
+          [
+            46.47,
+            0
+          ],
+          [
+            58.8,
+            0
+          ]
+        ]
+      },
+      "length_km": 12.33
+    },
+    {
+      "id": "E_NML_GVI_L2",
+      "from": "ST_NML",
+      "to": "ST_GVI",
+      "track_id": "L2",
+      "geometry": {
+        "polyline": [
+          [
+            46.47,
+            0
+          ],
+          [
+            58.8,
+            0
+          ]
+        ]
+      },
+      "length_km": 12.33
+    },
+    {
+      "id": "E_GVI_CPP_L1",
+      "from": "ST_GVI",
+      "to": "ST_CPP",
+      "track_id": "L1",
+      "geometry": {
+        "polyline": [
+          [
+            58.8,
+            0
+          ],
+          [
+            65.37,
+            0
+          ]
+        ]
+      },
+      "length_km": 6.57
+    },
+    {
+      "id": "E_GVI_CPP_T1",
+      "from": "ST_GVI",
+      "to": "ST_CPP",
+      "track_id": "T1",
+      "geometry": {
+        "polyline": [
+          [
+            58.8,
+            0
+          ],
+          [
+            65.37,
+            0
+          ]
+        ]
+      },
+      "length_km": 6.57
+    },
+    {
+      "id": "E_GVI_CPP_T2",
+      "from": "ST_GVI",
+      "to": "ST_CPP",
+      "track_id": "T2",
+      "geometry": {
+        "polyline": [
+          [
+            58.8,
+            0
+          ],
+          [
+            65.37,
+            0
+          ]
+        ]
+      },
+      "length_km": 6.57
+    },
+    {
+      "id": "E_GVI_CPP_L2",
+      "from": "ST_GVI",
+      "to": "ST_CPP",
+      "track_id": "L2",
+      "geometry": {
+        "polyline": [
+          [
+            58.8,
+            0
+          ],
+          [
+            65.37,
+            0
+          ]
+        ]
+      },
+      "length_km": 6.57
+    },
+    {
+      "id": "E_CPP_BTVA_L1",
+      "from": "ST_CPP",
+      "to": "ST_BTVA",
+      "track_id": "L1",
+      "geometry": {
+        "polyline": [
+          [
+            65.37,
+            0
+          ],
+          [
+            69.8,
+            0
+          ]
+        ]
+      },
+      "length_km": 4.43
+    },
+    {
+      "id": "E_CPP_BTVA_T1",
+      "from": "ST_CPP",
+      "to": "ST_BTVA",
+      "track_id": "T1",
+      "geometry": {
+        "polyline": [
+          [
+            65.37,
+            0
+          ],
+          [
+            69.8,
+            0
+          ]
+        ]
+      },
+      "length_km": 4.43
+    },
+    {
+      "id": "E_CPP_BTVA_T2",
+      "from": "ST_CPP",
+      "to": "ST_BTVA",
+      "track_id": "T2",
+      "geometry": {
+        "polyline": [
+          [
+            65.37,
+            0
+          ],
+          [
+            69.8,
+            0
+          ]
+        ]
+      },
+      "length_km": 4.43
+    },
+    {
+      "id": "E_CPP_BTVA_L2",
+      "from": "ST_CPP",
+      "to": "ST_BTVA",
+      "track_id": "L2",
+      "geometry": {
+        "polyline": [
+          [
+            65.37,
+            0
+          ],
+          [
+            69.8,
+            0
+          ]
+        ]
+      },
+      "length_km": 4.43
+    },
+    {
+      "id": "E_BTVA_SGDM_L1",
+      "from": "ST_BTVA",
+      "to": "ST_SGDM",
+      "track_id": "L1",
+      "geometry": {
+        "polyline": [
+          [
+            69.8,
+            0
+          ],
+          [
+            78.64,
+            0
+          ]
+        ]
+      },
+      "length_km": 8.84
+    },
+    {
+      "id": "E_BTVA_SGDM_T1",
+      "from": "ST_BTVA",
+      "to": "ST_SGDM",
+      "track_id": "T1",
+      "geometry": {
+        "polyline": [
+          [
+            69.8,
+            0
+          ],
+          [
+            78.64,
+            0
+          ]
+        ]
+      },
+      "length_km": 8.84
+    },
+    {
+      "id": "E_BTVA_SGDM_T2",
+      "from": "ST_BTVA",
+      "to": "ST_SGDM",
+      "track_id": "T2",
+      "geometry": {
+        "polyline": [
+          [
+            69.8,
+            0
+          ],
+          [
+            78.64,
+            0
+          ]
+        ]
+      },
+      "length_km": 8.84
+    },
+    {
+      "id": "E_BTVA_SGDM_L2",
+      "from": "ST_BTVA",
+      "to": "ST_SGDM",
+      "track_id": "L2",
+      "geometry": {
+        "polyline": [
+          [
+            69.8,
+            0
+          ],
+          [
+            78.64,
+            0
+          ]
+        ]
+      },
+      "length_km": 8.84
+    },
+    {
+      "id": "E_SGDM_PDU_L1",
+      "from": "ST_SGDM",
+      "to": "ST_PDU",
+      "track_id": "L1",
+      "geometry": {
+        "polyline": [
+          [
+            78.64,
+            0
+          ],
+          [
+            88.71,
+            0
+          ]
+        ]
+      },
+      "length_km": 10.07
+    },
+    {
+      "id": "E_SGDM_PDU_T1",
+      "from": "ST_SGDM",
+      "to": "ST_PDU",
+      "track_id": "T1",
+      "geometry": {
+        "polyline": [
+          [
+            78.64,
+            0
+          ],
+          [
+            88.71,
+            0
+          ]
+        ]
+      },
+      "length_km": 10.07
+    },
+    {
+      "id": "E_SGDM_PDU_T2",
+      "from": "ST_SGDM",
+      "to": "ST_PDU",
+      "track_id": "T2",
+      "geometry": {
+        "polyline": [
+          [
+            78.64,
+            0
+          ],
+          [
+            88.71,
+            0
+          ]
+        ]
+      },
+      "length_km": 10.07
+    },
+    {
+      "id": "E_SGDM_PDU_L2",
+      "from": "ST_SGDM",
+      "to": "ST_PDU",
+      "track_id": "L2",
+      "geometry": {
+        "polyline": [
+          [
+            78.64,
+            0
+          ],
+          [
+            88.71,
+            0
+          ]
+        ]
+      },
+      "length_km": 10.07
+    },
+    {
+      "id": "E_PDU_DUSI_L1",
+      "from": "ST_PDU",
+      "to": "ST_DUSI",
+      "track_id": "L1",
+      "geometry": {
+        "polyline": [
+          [
+            88.71,
+            0
+          ],
+          [
+            97.53,
+            0
+          ]
+        ]
+      },
+      "length_km": 8.82
+    },
+    {
+      "id": "E_PDU_DUSI_T1",
+      "from": "ST_PDU",
+      "to": "ST_DUSI",
+      "track_id": "T1",
+      "geometry": {
+        "polyline": [
+          [
+            88.71,
+            0
+          ],
+          [
+            97.53,
+            0
+          ]
+        ]
+      },
+      "length_km": 8.82
+    },
+    {
+      "id": "E_PDU_DUSI_T2",
+      "from": "ST_PDU",
+      "to": "ST_DUSI",
+      "track_id": "T2",
+      "geometry": {
+        "polyline": [
+          [
+            88.71,
+            0
+          ],
+          [
+            97.53,
+            0
+          ]
+        ]
+      },
+      "length_km": 8.82
+    },
+    {
+      "id": "E_PDU_DUSI_L2",
+      "from": "ST_PDU",
+      "to": "ST_DUSI",
+      "track_id": "L2",
+      "geometry": {
+        "polyline": [
+          [
+            88.71,
+            0
+          ],
+          [
+            97.53,
+            0
+          ]
+        ]
+      },
+      "length_km": 8.82
+    },
+    {
+      "id": "E_DUSI_CHE_L1",
+      "from": "ST_DUSI",
+      "to": "ST_CHE",
+      "track_id": "L1",
+      "geometry": {
+        "polyline": [
+          [
+            97.53,
+            0
+          ],
+          [
+            103.99,
+            0
+          ]
+        ]
+      },
+      "length_km": 6.46
+    },
+    {
+      "id": "E_DUSI_CHE_T1",
+      "from": "ST_DUSI",
+      "to": "ST_CHE",
+      "track_id": "T1",
+      "geometry": {
+        "polyline": [
+          [
+            97.53,
+            0
+          ],
+          [
+            103.99,
+            0
+          ]
+        ]
+      },
+      "length_km": 6.46
+    },
+    {
+      "id": "E_DUSI_CHE_T2",
+      "from": "ST_DUSI",
+      "to": "ST_CHE",
+      "track_id": "T2",
+      "geometry": {
+        "polyline": [
+          [
+            97.53,
+            0
+          ],
+          [
+            103.99,
+            0
+          ]
+        ]
+      },
+      "length_km": 6.46
+    },
+    {
+      "id": "E_DUSI_CHE_L2",
+      "from": "ST_DUSI",
+      "to": "ST_CHE",
+      "track_id": "L2",
+      "geometry": {
+        "polyline": [
+          [
+            97.53,
+            0
+          ],
+          [
+            103.99,
+            0
+          ]
+        ]
+      },
+      "length_km": 6.46
+    },
+    {
+      "id": "E_CHE_ULM_L1",
+      "from": "ST_CHE",
+      "to": "ST_ULM",
+      "track_id": "L1",
+      "geometry": {
+        "polyline": [
+          [
+            103.99,
+            0
+          ],
+          [
+            114.03,
+            0
+          ]
+        ]
+      },
+      "length_km": 10.04
+    },
+    {
+      "id": "E_CHE_ULM_T1",
+      "from": "ST_CHE",
+      "to": "ST_ULM",
+      "track_id": "T1",
+      "geometry": {
+        "polyline": [
+          [
+            103.99,
+            0
+          ],
+          [
+            114.03,
+            0
+          ]
+        ]
+      },
+      "length_km": 10.04
+    },
+    {
+      "id": "E_CHE_ULM_T2",
+      "from": "ST_CHE",
+      "to": "ST_ULM",
+      "track_id": "T2",
+      "geometry": {
+        "polyline": [
+          [
+            103.99,
+            0
+          ],
+          [
+            114.03,
+            0
+          ]
+        ]
+      },
+      "length_km": 10.04
+    },
+    {
+      "id": "E_CHE_ULM_L2",
+      "from": "ST_CHE",
+      "to": "ST_ULM",
+      "track_id": "L2",
+      "geometry": {
+        "polyline": [
+          [
+            103.99,
+            0
+          ],
+          [
+            114.03,
+            0
+          ]
+        ]
+      },
+      "length_km": 10.04
+    },
+    {
+      "id": "E_ULM_TIU_L1",
+      "from": "ST_ULM",
+      "to": "ST_TIU",
+      "track_id": "L1",
+      "geometry": {
+        "polyline": [
+          [
+            114.03,
+            0
+          ],
+          [
+            123.66,
+            0
+          ]
+        ]
+      },
+      "length_km": 9.63
+    },
+    {
+      "id": "E_ULM_TIU_T1",
+      "from": "ST_ULM",
+      "to": "ST_TIU",
+      "track_id": "T1",
+      "geometry": {
+        "polyline": [
+          [
+            114.03,
+            0
+          ],
+          [
+            123.66,
+            0
+          ]
+        ]
+      },
+      "length_km": 9.63
+    },
+    {
+      "id": "E_ULM_TIU_T2",
+      "from": "ST_ULM",
+      "to": "ST_TIU",
+      "track_id": "T2",
+      "geometry": {
+        "polyline": [
+          [
+            114.03,
+            0
+          ],
+          [
+            123.66,
+            0
+          ]
+        ]
+      },
+      "length_km": 9.63
+    },
+    {
+      "id": "E_ULM_TIU_L2",
+      "from": "ST_ULM",
+      "to": "ST_TIU",
+      "track_id": "L2",
+      "geometry": {
+        "polyline": [
+          [
+            114.03,
+            0
+          ],
+          [
+            123.66,
+            0
+          ]
+        ]
+      },
+      "length_km": 9.63
+    },
+    {
+      "id": "E_TIU_HCM_L1",
+      "from": "ST_TIU",
+      "to": "ST_HCM",
+      "track_id": "L1",
+      "geometry": {
+        "polyline": [
+          [
+            123.66,
+            0
+          ],
+          [
+            129.09,
+            0
+          ]
+        ]
+      },
+      "length_km": 5.43
+    },
+    {
+      "id": "E_TIU_HCM_T1",
+      "from": "ST_TIU",
+      "to": "ST_HCM",
+      "track_id": "T1",
+      "geometry": {
+        "polyline": [
+          [
+            123.66,
+            0
+          ],
+          [
+            129.09,
+            0
+          ]
+        ]
+      },
+      "length_km": 5.43
+    },
+    {
+      "id": "E_TIU_HCM_T2",
+      "from": "ST_TIU",
+      "to": "ST_HCM",
+      "track_id": "T2",
+      "geometry": {
+        "polyline": [
+          [
+            123.66,
+            0
+          ],
+          [
+            129.09,
+            0
+          ]
+        ]
+      },
+      "length_km": 5.43
+    },
+    {
+      "id": "E_TIU_HCM_L2",
+      "from": "ST_TIU",
+      "to": "ST_HCM",
+      "track_id": "L2",
+      "geometry": {
+        "polyline": [
+          [
+            123.66,
+            0
+          ],
+          [
+            129.09,
+            0
+          ]
+        ]
+      },
+      "length_km": 5.43
+    },
+    {
+      "id": "E_HCM_KBM_L1",
+      "from": "ST_HCM",
+      "to": "ST_KBM",
+      "track_id": "L1",
+      "geometry": {
+        "polyline": [
+          [
+            129.09,
+            0
+          ],
+          [
+            137.38,
+            0
+          ]
+        ]
+      },
+      "length_km": 8.29
+    },
+    {
+      "id": "E_HCM_KBM_T1",
+      "from": "ST_HCM",
+      "to": "ST_KBM",
+      "track_id": "T1",
+      "geometry": {
+        "polyline": [
+          [
+            129.09,
+            0
+          ],
+          [
+            137.38,
+            0
+          ]
+        ]
+      },
+      "length_km": 8.29
+    },
+    {
+      "id": "E_HCM_KBM_T2",
+      "from": "ST_HCM",
+      "to": "ST_KBM",
+      "track_id": "T2",
+      "geometry": {
+        "polyline": [
+          [
+            129.09,
+            0
+          ],
+          [
+            137.38,
+            0
+          ]
+        ]
+      },
+      "length_km": 8.29
+    },
+    {
+      "id": "E_HCM_KBM_L2",
+      "from": "ST_HCM",
+      "to": "ST_KBM",
+      "track_id": "L2",
+      "geometry": {
+        "polyline": [
+          [
+            129.09,
+            0
+          ],
+          [
+            137.38,
+            0
+          ]
+        ]
+      },
+      "length_km": 8.29
+    },
+    {
+      "id": "E_KBM_DGB_L1",
+      "from": "ST_KBM",
+      "to": "ST_DGB",
+      "track_id": "L1",
+      "geometry": {
+        "polyline": [
+          [
+            137.38,
+            0
+          ],
+          [
+            145.36,
+            0
+          ]
+        ]
+      },
+      "length_km": 7.98
+    },
+    {
+      "id": "E_KBM_DGB_T1",
+      "from": "ST_KBM",
+      "to": "ST_DGB",
+      "track_id": "T1",
+      "geometry": {
+        "polyline": [
+          [
+            137.38,
+            0
+          ],
+          [
+            145.36,
+            0
+          ]
+        ]
+      },
+      "length_km": 7.98
+    },
+    {
+      "id": "E_KBM_DGB_T2",
+      "from": "ST_KBM",
+      "to": "ST_DGB",
+      "track_id": "T2",
+      "geometry": {
+        "polyline": [
+          [
+            137.38,
+            0
+          ],
+          [
+            145.36,
+            0
+          ]
+        ]
+      },
+      "length_km": 7.98
+    },
+    {
+      "id": "E_KBM_DGB_L2",
+      "from": "ST_KBM",
+      "to": "ST_DGB",
+      "track_id": "L2",
+      "geometry": {
+        "polyline": [
+          [
+            137.38,
+            0
+          ],
+          [
+            145.36,
+            0
+          ]
+        ]
+      },
+      "length_km": 7.98
+    },
+    {
+      "id": "E_DGB_NWP_L1",
+      "from": "ST_DGB",
+      "to": "ST_NWP",
+      "track_id": "L1",
+      "geometry": {
+        "polyline": [
+          [
+            145.36,
+            0
+          ],
+          [
+            151.3,
+            0
+          ]
+        ]
+      },
+      "length_km": 5.94
+    },
+    {
+      "id": "E_DGB_NWP_T1",
+      "from": "ST_DGB",
+      "to": "ST_NWP",
+      "track_id": "T1",
+      "geometry": {
+        "polyline": [
+          [
+            145.36,
+            0
+          ],
+          [
+            151.3,
+            0
+          ]
+        ]
+      },
+      "length_km": 5.94
+    },
+    {
+      "id": "E_DGB_NWP_T2",
+      "from": "ST_DGB",
+      "to": "ST_NWP",
+      "track_id": "T2",
+      "geometry": {
+        "polyline": [
+          [
+            145.36,
+            0
+          ],
+          [
+            151.3,
+            0
+          ]
+        ]
+      },
+      "length_km": 5.94
+    },
+    {
+      "id": "E_DGB_NWP_L2",
+      "from": "ST_DGB",
+      "to": "ST_NWP",
+      "track_id": "L2",
+      "geometry": {
+        "polyline": [
+          [
+            145.36,
+            0
+          ],
+          [
+            151.3,
+            0
+          ]
+        ]
+      },
+      "length_km": 5.94
+    },
+    {
+      "id": "E_NWP_RMZ_L1",
+      "from": "ST_NWP",
+      "to": "ST_RMZ",
+      "track_id": "L1",
+      "geometry": {
+        "polyline": [
+          [
+            151.3,
+            0
+          ],
+          [
+            158.31,
+            0
+          ]
+        ]
+      },
+      "length_km": 7.01
+    },
+    {
+      "id": "E_NWP_RMZ_T1",
+      "from": "ST_NWP",
+      "to": "ST_RMZ",
+      "track_id": "T1",
+      "geometry": {
+        "polyline": [
+          [
+            151.3,
+            0
+          ],
+          [
+            158.31,
+            0
+          ]
+        ]
+      },
+      "length_km": 7.01
+    },
+    {
+      "id": "E_NWP_RMZ_T2",
+      "from": "ST_NWP",
+      "to": "ST_RMZ",
+      "track_id": "T2",
+      "geometry": {
+        "polyline": [
+          [
+            151.3,
+            0
+          ],
+          [
+            158.31,
+            0
+          ]
+        ]
+      },
+      "length_km": 7.01
+    },
+    {
+      "id": "E_NWP_RMZ_L2",
+      "from": "ST_NWP",
+      "to": "ST_RMZ",
+      "track_id": "L2",
+      "geometry": {
+        "polyline": [
+          [
+            151.3,
+            0
+          ],
+          [
+            158.31,
+            0
+          ]
+        ]
+      },
+      "length_km": 7.01
+    },
+    {
+      "id": "E_RMZ_PUN_L1",
+      "from": "ST_RMZ",
+      "to": "ST_PUN",
+      "track_id": "L1",
+      "geometry": {
+        "polyline": [
+          [
+            158.31,
+            0
+          ],
+          [
+            164.54,
+            0
+          ]
+        ]
+      },
+      "length_km": 6.23
+    },
+    {
+      "id": "E_RMZ_PUN_T1",
+      "from": "ST_RMZ",
+      "to": "ST_PUN",
+      "track_id": "T1",
+      "geometry": {
+        "polyline": [
+          [
+            158.31,
+            0
+          ],
+          [
+            164.54,
+            0
+          ]
+        ]
+      },
+      "length_km": 6.23
+    },
+    {
+      "id": "E_RMZ_PUN_T2",
+      "from": "ST_RMZ",
+      "to": "ST_PUN",
+      "track_id": "T2",
+      "geometry": {
+        "polyline": [
+          [
+            158.31,
+            0
+          ],
+          [
+            164.54,
+            0
+          ]
+        ]
+      },
+      "length_km": 6.23
+    },
+    {
+      "id": "E_RMZ_PUN_L2",
+      "from": "ST_RMZ",
+      "to": "ST_PUN",
+      "track_id": "L2",
+      "geometry": {
+        "polyline": [
+          [
+            158.31,
+            0
+          ],
+          [
+            164.54,
+            0
+          ]
+        ]
+      },
+      "length_km": 6.23
+    },
+    {
+      "id": "E_PUN_PSA_L1",
+      "from": "ST_PUN",
+      "to": "ST_PSA",
+      "track_id": "L1",
+      "geometry": {
+        "polyline": [
+          [
+            164.54,
+            0
+          ],
+          [
+            176.83,
+            0
+          ]
+        ]
+      },
+      "length_km": 12.29
+    },
+    {
+      "id": "E_PUN_PSA_T1",
+      "from": "ST_PUN",
+      "to": "ST_PSA",
+      "track_id": "T1",
+      "geometry": {
+        "polyline": [
+          [
+            164.54,
+            0
+          ],
+          [
+            176.83,
+            0
+          ]
+        ]
+      },
+      "length_km": 12.29
+    },
+    {
+      "id": "E_PUN_PSA_T2",
+      "from": "ST_PUN",
+      "to": "ST_PSA",
+      "track_id": "T2",
+      "geometry": {
+        "polyline": [
+          [
+            164.54,
+            0
+          ],
+          [
+            176.83,
+            0
+          ]
+        ]
+      },
+      "length_km": 12.29
+    },
+    {
+      "id": "E_PUN_PSA_L2",
+      "from": "ST_PUN",
+      "to": "ST_PSA",
+      "track_id": "L2",
+      "geometry": {
+        "polyline": [
+          [
+            164.54,
+            0
+          ],
+          [
+            176.83,
+            0
+          ]
+        ]
+      },
+      "length_km": 12.29
+    }
+  ],
+  "section_id": "HWH-BWN",
+  "name": "Howrah - Barddhaman Section",
+  "renderHints": {
+    "km_to_px": 10,
+    "panel_px_height": 300,
+    "track_lane_y": {
+      "L1": 60,
+      "T1": 100,
+      "T2": 140,
+      "L2": 180
+    },
+    "colors": {
+      "main": "#3b82f6",
+      "loop": "#eab308",
+      "L1": "#eab308",
+      "T1": "#3b82f6",
+      "T2": "#3b82f6",
+      "L2": "#eab308"
+    }
+  },
+  "tracks": [
+    {
+      "id": "L1",
+      "description": "Down Loop",
+      "style": {
+        "width_px": 2,
+        "color": "loop"
+      }
+    },
+    {
+      "id": "T1",
+      "description": "Down Main",
+      "style": {
+        "width_px": 4,
+        "color": "main"
+      }
+    },
+    {
+      "id": "T2",
+      "description": "Up Main",
+      "style": {
+        "width_px": 4,
+        "color": "main"
+      }
+    },
+    {
+      "id": "L2",
+      "description": "Up Loop",
+      "style": {
+        "width_px": 2,
+        "color": "loop"
+      }
+    }
+  ]
+}

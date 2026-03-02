@@ -1,0 +1,63 @@
+{
+  "station": "NEW COOCH BEHAR (NCB)",
+  "width": 1500,
+  "height": 900,
+  "bgImage": "",
+  "tracks": [
+    { "id": "track-goods", "label": "GOODS SIDING", "color": "#AAAAAA", "width": 2, "d": "M 200 100 L 1300 100" },
+
+    { "id": "track-pf1", "label": "LOOP 1 (PF-1)", "color": "#FFFFFF", "width": 2, "d": "M 50 380 Q 200 380 250 160 L 1250 160 Q 1300 380 1450 380" },
+
+    { "id": "track-pf2", "label": "LOOP 2 (PF-2)", "color": "#FFFFFF", "width": 2, "d": "M 100 380 Q 220 380 260 240 L 1240 240 Q 1280 380 1400 380" },
+
+    { "id": "track-pf3", "label": "LOOP 3 (PF-3)", "color": "#FFFFFF", "width": 2, "d": "M 150 380 Q 240 380 280 320 L 1220 320 Q 1260 380 1350 380" },
+
+    { "id": "track-up-main", "label": "UP MAIN (THRU)", "color": "#FFD700", "width": 4, "d": "M 0 380 L 1500 380" },
+
+    { "id": "track-middle", "label": "MIDDLE / REV", "color": "#888888", "width": 3, "d": "M 50 420 L 1450 420" },
+
+    { "id": "track-dn-main", "label": "DN MAIN (THRU)", "color": "#FFD700", "width": 4, "d": "M 0 460 L 1500 460" },
+
+    { "id": "track-pf4", "label": "LOOP 4 (PF-4)", "color": "#FFFFFF", "width": 2, "d": "M 150 460 Q 240 460 280 520 L 1220 520 Q 1260 460 1350 460" },
+
+    { "id": "track-pf5", "label": "LOOP 5 (PF-5)", "color": "#FFFFFF", "width": 2, "d": "M 100 460 Q 220 460 260 600 L 1240 600 Q 1280 460 1400 460" },
+
+    { "id": "track-pf6", "label": "LOOP 6 (PF-6)", "color": "#FFFFFF", "width": 2, "d": "M 50 460 Q 200 460 250 680 L 1250 680 Q 1300 460 1450 460" },
+
+    { "id": "track-pf7", "label": "LOOP 7 (PF-7)", "color": "#FFFFFF", "width": 2, "d": "M 20 460 Q 180 460 230 760 L 1270 760 Q 1320 460 1480 460" }
+  ],
+  "platforms": [
+    { "id": "PF1", "label": "PF-1 (Side)", "x": 400, "y": 130, "width": 700, "height": 20 },
+    
+    { "id": "PF2_3", "label": "PF-2 / PF-3", "x": 400, "y": 270, "width": 700, "height": 40 },
+    
+    { "id": "PF4_5", "label": "PF-4 / PF-5", "x": 400, "y": 550, "width": 700, "height": 40 },
+    
+    { "id": "PF6_7", "label": "PF-6 / PF-7", "x": 400, "y": 710, "width": 700, "height": 40 }
+  ],
+  "signals": [
+    { "id": "S-Home-Up", "x": 100, "y": 380, "color": "green", "label": "Home UP" },
+    { "id": "S-Home-Dn", "x": 1400, "y": 460, "color": "green", "label": "Home DN" },
+    
+    { "id": "S-L1", "x": 1200, "y": 160, "color": "red", "label": "S-L1" },
+    { "id": "S-L2", "x": 1180, "y": 240, "color": "red", "label": "S-L2" },
+    { "id": "S-L3", "x": 1160, "y": 320, "color": "red", "label": "S-L3" },
+    
+    { "id": "S-L4", "x": 340, "y": 520, "color": "red", "label": "S-L4" },
+    { "id": "S-L5", "x": 320, "y": 600, "color": "red", "label": "S-L5" },
+    { "id": "S-L6", "x": 300, "y": 680, "color": "red", "label": "S-L6" },
+    { "id": "S-L7", "x": 280, "y": 760, "color": "red", "label": "S-L7" }
+  ],
+  "switches": [
+    { "id": "SW-1", "x": 200, "y": 380, "state": "N" },
+    { "id": "SW-2", "x": 1300, "y": 380, "state": "N" },
+    { "id": "SW-3", "x": 200, "y": 460, "state": "N" },
+    { "id": "SW-4", "x": 1300, "y": 460, "state": "N" }
+  ],
+  "trains": [
+    { "id": "T1", "displayId": "RAJ-EXP", "pathId": "track-up-main", "progress": 0.4, "color": "#FF4444", "direction": "UP" },
+    { "id": "T2", "displayId": "GOODS", "pathId": "track-middle", "progress": 0.6, "color": "#8B4513", "direction": "UP" },
+    { "id": "T3", "displayId": "VB-EXP", "pathId": "track-pf2", "progress": 0.5, "color": "#0000FF", "direction": "UP" },
+    { "id": "T4", "displayId": "NE-EXP", "pathId": "track-pf5", "progress": 0.3, "color": "#00FF00", "direction": "DN" }
+  ]
+}

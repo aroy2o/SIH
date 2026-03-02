@@ -1,0 +1,309 @@
+D:\A1\Machine_Learning\AxisTrainNetwork\Optimization_engine\python>python milp_csv.py 
+Loading corridor_clean.csv ...
+Loaded 30 stations, 65 blocks
+Loading train schedules from combined_schedule.csv ...
+Loaded 9 passenger trains
+Loading freight trains ...
+Loaded 2902 freight trains (total)
+Using 10 freight trains for optimization
+Solving MILP with CBC...
+Welcome to the CBC MILP Solver 
+Version: 2.10.3
+Build Date: Dec 15 2019
+
+command line - C:\Users\Asus\AppData\Local\Programs\Python\Python312\Lib\site-packages\pulp\apis\../solverdir/cbc/win/i64/cbc.exe C:\Users\Asus\AppData\Local\Temp\cfb1f192680f48f28e7feb447514b375-pulp.mps -max -sec 300 -timeMode elapsed -branch -printingOptions all -solution C:\Users\Asus\AppData\Local\Temp\cfb1f192680f48f28e7feb447514b375-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 2015 COLUMNS
+At line 9057 RHS
+At line 11068 BOUNDS
+At line 12339 ENDATA
+Problem MODEL has 2010 rows, 1270 columns and 5511 elements
+Coin0008I MODEL read with 0 errors
+seconds was changed from 1e+100 to 300
+Option for timeMode changed from cpu to elapsed
+Continuous objective value is 10 - 0.02 seconds
+Cgl0003I 0 fixed, 0 tightened bounds, 601 strengthened rows, 0 substitutions
+Cgl0003I 0 fixed, 0 tightened bounds, 11 strengthened rows, 0 substitutions
+Cgl0003I 0 fixed, 0 tightened bounds, 2 strengthened rows, 0 substitutions
+Cgl0003I 0 fixed, 0 tightened bounds, 1 strengthened rows, 0 substitutions
+Cgl0004I processed model has 1911 rows, 1216 columns (724 integer (724 of which binary)) and 5250 elements
+Cbc0045I 10 integer variables out of 724 objects (724 integer) have cost of -1 - high priority
+Cbc0045I branch on satisfied N create fake objective Y random cost Y
+Cbc0038I Initial state - 714 integers unsatisfied sum - 140.288
+Cbc0038I Pass   1: suminf.    0.12314 (2) obj. -10 iterations 817
+Cbc0038I Pass   2: suminf.    0.09501 (2) obj. -10 iterations 7
+Cbc0038I Pass   3: suminf.    5.30711 (211) obj. -6 iterations 439
+Cbc0038I Pass   4: suminf.    4.02506 (204) obj. -6 iterations 67
+Cbc0038I Pass   5: suminf.    3.33624 (187) obj. -6 iterations 29
+Cbc0038I Pass   6: suminf.    2.72014 (162) obj. -6 iterations 44
+Cbc0038I Pass   7: suminf.    2.16189 (126) obj. -6 iterations 73
+Cbc0038I Pass   8: suminf.    1.73851 (112) obj. -6 iterations 60
+Cbc0038I Pass   9: suminf.    1.07763 (65) obj. -6 iterations 78
+Cbc0038I Pass  10: suminf.    0.74680 (41) obj. -6 iterations 56
+Cbc0038I Pass  11: suminf.    0.36382 (8) obj. -6 iterations 77
+Cbc0038I Pass  12: suminf.    0.20599 (7) obj. -6 iterations 44
+Cbc0038I Pass  13: suminf.    0.14444 (7) obj. -6 iterations 23
+Cbc0038I Pass  14: suminf.    0.20964 (3) obj. -6 iterations 34
+Cbc0038I Pass  15: suminf.    0.23478 (3) obj. -6 iterations 4
+Cbc0038I Pass  16: suminf.    5.56794 (228) obj. -6 iterations 427
+Cbc0038I Pass  17: suminf.    4.70633 (218) obj. -6 iterations 39
+Cbc0038I Pass  18: suminf.    3.62559 (177) obj. -6 iterations 87
+Cbc0038I Pass  19: suminf.    3.05385 (165) obj. -6 iterations 41
+Cbc0038I Pass  20: suminf.    2.33532 (136) obj. -6 iterations 69
+Cbc0038I Pass  21: suminf.    1.47597 (80) obj. -6 iterations 85
+Cbc0038I Pass  22: suminf.    1.06082 (49) obj. -6 iterations 73
+Cbc0038I Pass  23: suminf.    0.53992 (22) obj. -6 iterations 71
+Cbc0038I Pass  24: suminf.    0.38106 (13) obj. -6 iterations 94
+Cbc0038I Pass  25: suminf.    0.32158 (6) obj. -6 iterations 44
+Cbc0038I Pass  26: suminf.    0.16634 (6) obj. -6 iterations 21
+Cbc0038I Pass  27: suminf.    0.14514 (6) obj. -6 iterations 26
+Cbc0038I Pass  28: suminf.    0.27193 (4) obj. -6 iterations 18
+Cbc0038I Pass  29: suminf.    0.15293 (5) obj. -6 iterations 12
+Cbc0038I Pass  30: suminf.    0.26321 (4) obj. -6 iterations 15
+Cbc0038I Pass  31: suminf.    0.12792 (4) obj. -6 iterations 14
+Cbc0038I Pass  32: suminf.    5.36176 (226) obj. -5 iterations 459
+Cbc0038I Pass  33: suminf.    4.38291 (227) obj. -5 iterations 55
+Cbc0038I Pass  34: suminf.    3.58597 (189) obj. -5 iterations 65
+Cbc0038I Pass  35: suminf.    2.38824 (140) obj. -5 iterations 118
+Cbc0038I Pass  36: suminf.    1.79477 (105) obj. -5 iterations 70
+Cbc0038I Pass  37: suminf.    1.05938 (56) obj. -5 iterations 84
+Cbc0038I Pass  38: suminf.    0.72008 (43) obj. -5 iterations 40
+Cbc0038I Pass  39: suminf.    0.88905 (20) obj. -5 iterations 99
+Cbc0038I Pass  40: suminf.    0.50348 (13) obj. -5 iterations 56
+Cbc0038I Pass  41: suminf.    0.31880 (11) obj. -5 iterations 44
+Cbc0038I Pass  42: suminf.    0.23852 (5) obj. -5 iterations 47
+Cbc0038I Pass  43: suminf.    0.21234 (5) obj. -5 iterations 11
+Cbc0038I Pass  44: suminf.    0.21970 (3) obj. -5 iterations 14
+Cbc0038I Pass  45: suminf.    0.19378 (3) obj. -5 iterations 5
+Cbc0038I Pass  46: suminf.    4.98514 (197) obj. -4 iterations 402
+Cbc0038I Pass  47: suminf.    4.23945 (184) obj. -4 iterations 47
+Cbc0038I Pass  48: suminf.    3.07961 (162) obj. -4 iterations 56
+Cbc0038I Pass  49: suminf.    2.07353 (113) obj. -4 iterations 90
+Cbc0038I Pass  50: suminf.    1.06229 (61) obj. -4 iterations 121
+Cbc0038I Pass  51: suminf.    0.73087 (41) obj. -4 iterations 55
+Cbc0038I Pass  52: suminf.    0.37135 (17) obj. -4 iterations 100
+Cbc0038I Pass  53: suminf.    0.36717 (9) obj. -4 iterations 54
+Cbc0038I Pass  54: suminf.    0.18881 (9) obj. -4 iterations 45
+Cbc0038I Pass  55: suminf.    0.32941 (5) obj. -4 iterations 36
+Cbc0038I Pass  56: suminf.    0.14165 (4) obj. -4 iterations 23
+Cbc0038I Pass  57: suminf.    0.10999 (5) obj. -4 iterations 31
+Cbc0038I Pass  58: suminf.    0.11217 (4) obj. -4 iterations 31
+Cbc0038I Pass  59: suminf.    0.06488 (2) obj. -4 iterations 17
+Cbc0038I Pass  60: suminf.    0.04695 (2) obj. -4 iterations 11
+Cbc0038I Pass  61: suminf.    0.21046 (2) obj. -4 iterations 3
+Cbc0038I Pass  62: suminf.    5.40138 (236) obj. -6 iterations 474
+Cbc0038I Pass  63: suminf.    4.24297 (223) obj. -6 iterations 57
+Cbc0038I Pass  64: suminf.    3.68129 (204) obj. -6 iterations 44
+Cbc0038I Pass  65: suminf.    2.67154 (171) obj. -6 iterations 74
+Cbc0038I Pass  66: suminf.    1.84175 (118) obj. -6 iterations 108
+Cbc0038I Pass  67: suminf.    1.31388 (68) obj. -6 iterations 94
+Cbc0038I Pass  68: suminf.    0.82703 (39) obj. -6 iterations 65
+Cbc0038I Pass  69: suminf.    0.42929 (14) obj. -6 iterations 78
+Cbc0038I Pass  70: suminf.    0.33992 (10) obj. -6 iterations 42
+Cbc0038I Pass  71: suminf.    0.34244 (7) obj. -6 iterations 29
+Cbc0038I Pass  72: suminf.    0.26449 (7) obj. -6 iterations 22
+Cbc0038I Pass  73: suminf.    0.25314 (3) obj. -6 iterations 18
+Cbc0038I Pass  74: suminf.    0.20779 (3) obj. -6 iterations 3
+Cbc0038I Pass  75: suminf.    6.48385 (260) obj. -7 iterations 496
+Cbc0038I Pass  76: suminf.    4.55688 (239) obj. -7 iterations 95
+Cbc0038I Pass  77: suminf.    3.33545 (205) obj. -7 iterations 82
+Cbc0038I Pass  78: suminf.    2.59529 (157) obj. -7 iterations 83
+Cbc0038I Pass  79: suminf.    2.05640 (137) obj. -7 iterations 58
+Cbc0038I Pass  80: suminf.    1.49703 (94) obj. -7 iterations 81
+Cbc0038I Pass  81: suminf.    0.95970 (49) obj. -7 iterations 94
+Cbc0038I Pass  82: suminf.    0.45933 (22) obj. -7 iterations 74
+Cbc0038I Pass  83: suminf.    0.40785 (12) obj. -7 iterations 56
+Cbc0038I Pass  84: suminf.    0.40788 (14) obj. -7 iterations 47
+Cbc0038I Pass  85: suminf.    0.36458 (8) obj. -7 iterations 44
+Cbc0038I Pass  86: suminf.    0.27163 (8) obj. -7 iterations 37
+Cbc0038I Pass  87: suminf.    0.26529 (4) obj. -7 iterations 17
+Cbc0038I Pass  88: suminf.    0.24077 (6) obj. -7 iterations 9
+Cbc0038I Pass  89: suminf.    0.26064 (4) obj. -7 iterations 15
+Cbc0038I Pass  90: suminf.    0.23176 (4) obj. -7 iterations 10
+Cbc0038I Pass  91: suminf.    0.24679 (3) obj. -7 iterations 7
+Cbc0038I Pass  92: suminf.    0.21830 (3) obj. -7 iterations 4
+Cbc0038I Pass  93: suminf.    5.26201 (237) obj. -8 iterations 487
+Cbc0038I Pass  94: suminf.    4.04216 (224) obj. -8 iterations 71
+Cbc0038I Pass  95: suminf.    3.32281 (186) obj. -8 iterations 81
+Cbc0038I Pass  96: suminf.    2.46233 (157) obj. -8 iterations 80
+Cbc0038I Pass  97: suminf.    2.01604 (125) obj. -8 iterations 82
+Cbc0038I Pass  98: suminf.    1.55667 (84) obj. -8 iterations 87
+Cbc0038I Pass  99: suminf.    0.93323 (49) obj. -8 iterations 83
+Cbc0038I Pass 100: suminf.    5.66819 (243) obj. -6 iterations 443
+Cbc0038I No solution found this major pass
+Cbc0038I Before mini branch and bound, 1 integers at bound fixed and 1 continuous
+Cbc0038I Full problem 1911 rows 1216 columns, reduced to 1908 rows 1213 columns - too large
+Cbc0038I Mini branch and bound did not improve solution (0.95 seconds)
+Cbc0038I Full problem 1912 rows 1216 columns, reduced to 1912 rows 1216 columns - too large
+Cbc0038I After 1.00 seconds - Feasibility pump exiting - took 0.74 seconds
+Cbc0031I 224 added rows had average density of 8.4330357
+Cbc0013I At root node, 224 cuts changed objective from -10 to -10 in 10 passes
+Cbc0014I Cut generator 0 (Probing) - 2583 row cuts average 2.2 elements, 0 column cuts (22 active)  in 0.024 seconds - new frequency is -100
+Cbc0014I Cut generator 1 (Gomory) - 1687 row cuts average 8.3 elements, 0 column cuts (0 active)  in 0.039 seconds - new frequency is -100
+Cbc0014I Cut generator 2 (Knapsack) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.008 seconds - new frequency is -100
+Cbc0014I Cut generator 3 (Clique) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.009 seconds - new frequency is -100
+Cbc0014I Cut generator 4 (MixedIntegerRounding2) - 497 row cuts average 2.0 elements, 0 column cuts (0 active)  in 0.014 seconds - new frequency is -100
+Cbc0014I Cut generator 5 (FlowCover) - 0 row cuts average 0.0 elements, 0 column cuts (0 active)  in 0.024 seconds - new frequency is -100
+Cbc0014I Cut generator 6 (TwoMirCuts) - 2408 row cuts average 20.5 elements, 0 column cuts (0 active)  in 0.141 seconds - new frequency is -100      
+Cbc0010I After 0 nodes, 1 on tree, 1e+50 best solution, best possible -10 (1.77 seconds)
+Cbc0010I After 100 nodes, 80 on tree, 1e+50 best solution, best possible -10 (4.20 seconds)
+Cbc0004I Integer solution of -10 found after 4015 iterations and 127 nodes (4.25 seconds)
+Cbc0001I Search completed - best objective -10, took 4015 iterations and 127 nodes (4.25 seconds)
+Cbc0032I Strong branching done 1728 times (22341 iterations), fathomed 0 nodes and fixed 11 variables
+Cbc0035I Maximum depth 107, 0 variables fixed on reduced cost
+Cuts at root node changed objective from -10 to -10
+Probing was tried 10 times and created 2583 cuts of which 22 were active after adding rounds of cuts (0.024 seconds)
+Gomory was tried 10 times and created 1687 cuts of which 0 were active after adding rounds of cuts (0.039 seconds)
+Knapsack was tried 10 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.008 seconds)
+Clique was tried 10 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.009 seconds)
+MixedIntegerRounding2 was tried 10 times and created 497 cuts of which 0 were active after adding rounds of cuts (0.014 seconds)
+FlowCover was tried 10 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.024 seconds)
+TwoMirCuts was tried 10 times and created 2408 cuts of which 0 were active after adding rounds of cuts (0.141 seconds)
+ZeroHalf was tried 1 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.000 seconds)
+
+Result - Optimal solution found
+
+Objective value:                10.00000000
+Enumerated nodes:               127
+Total iterations:               4015
+Time (CPU seconds):             4.32
+Time (Wallclock seconds):       4.32
+
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       4.35   (Wallclock seconds):       4.35
+
+Status: Optimal
+Objective value: 10.0
+
+Accepted freight trains:
+   F_ABKPKJMS19082025211308
+   F_ACTRKSNK03082025063955
+   F_ACTRKSNK05082025092959
+   F_ACTRKSNK07082025152555
+   F_ACTRKSNK09082025124138
+   F_ACTRKSNK10082025123252
+   F_ACTRKSNK18082025104249
+   F_ACTRMGPV02082025090338
+   F_ACTRMGPV06082025102639
+   F_ACTRMGPV07082025123627
+
+Schedule for F_ABKPKJMS19082025211308:
+  Block GTLM-VZM   GTLM->VZM  e= 182.51  x= 185.02
+  Block VZM-KUK    VZM ->KUK  e= 675.23  x= 675.76
+  Block KUK-ALM    KUK ->ALM  e= 675.76  x= 676.28
+  Block ALM-KPL    ALM ->KPL  e= 696.11  x= 696.88
+  Block KPL-KTV    KPL ->KTV  e= 711.10  x= 712.55
+  Block KTV-PDT    KTV ->PDT  e= 719.48  x= 720.00
+
+Schedule for F_ACTRKSNK03082025063955:
+  Block KBM-TIU    KBM ->TIU  e= 679.00  x= 679.79
+  Block TIU-ULM    TIU ->ULM  e= 679.79  x= 680.27
+  Block ULM-CHE    ULM ->CHE  e= 680.27  x= 680.94
+  Block CHE-DUSI   CHE ->DUSI e= 680.94  x= 681.96
+  Block DUSI-PDU   DUSI->PDU  e= 681.96  x= 682.67
+  Block PDU-SGDM   PDU ->SGDM e= 682.67  x= 683.11
+  Block SGDM-CPP   SGDM->CPP  e= 683.11  x= 684.10
+  Block CPP-GVI    CPP ->GVI  e= 684.10  x= 685.06
+  Block GVI-NML    GVI ->NML  e= 685.06  x= 685.42
+  Block NML-VZM    NML ->VZM  e= 685.42  x= 688.28
+  Block VZM-KUK    VZM ->KUK  e= 688.28  x= 688.81
+  Block KUK-ALM    KUK ->ALM  e= 688.81  x= 689.34
+  Block ALM-KPL    ALM ->KPL  e= 689.34  x= 690.11
+  Block KPL-KTV    KPL ->KTV  e= 718.55  x= 720.00
+
+Schedule for F_ACTRKSNK05082025092959:
+  Block PUN-NWP    PUN ->NWP  e=  55.00  x=  56.09
+  Block NWP-KBM    NWP ->KBM  e=  56.09  x=  56.93
+  Block KBM-TIU    KBM ->TIU  e=  56.93  x=  57.72
+  Block TIU-ULM    TIU ->ULM  e=  57.72  x=  58.20
+  Block ULM-CHE    ULM ->CHE  e=  58.20  x=  58.87
+  Block CHE-DUSI   CHE ->DUSI e=  58.87  x=  59.89
+  Block DUSI-PDU   DUSI->PDU  e=  59.89  x=  60.60
+  Block SGDM-CPP   SGDM->CPP  e=  60.60  x=  61.59
+  Block CPP-GVI    CPP ->GVI  e= 229.08  x= 230.04
+  Block GVI-NML    GVI ->NML  e= 230.04  x= 230.40
+  Block NML-VZM    NML ->VZM  e= 236.09  x= 238.95
+  Block VZM-KUK    VZM ->KUK  e= 238.95  x= 239.48
+  Block KUK-ALM    KUK ->ALM  e= 682.28  x= 682.81
+  Block ALM-KPL    ALM ->KPL  e= 702.88  x= 703.65
+  Block KPL-KTV    KPL ->KTV  e= 703.65  x= 705.10
+  Block KTV-PDT    KTV ->PDT  e= 712.96  x= 713.48
+
+Schedule for F_ACTRKSNK07082025152555:
+  Block PDU-SGDM   PDU ->SGDM e= 215.19  x= 215.63
+  Block SGDM-CPP   SGDM->CPP  e= 216.18  x= 217.17
+  Block CPP-GVI    CPP ->GVI  e= 223.11  x= 224.08
+  Block GVI-NML    GVI ->NML  e= 224.08  x= 224.43
+  Block NML-VZM    NML ->VZM  e= 228.23  x= 231.09
+  Block VZM-KUK    VZM ->KUK  e= 245.48  x= 669.23
+  Block KUK-ALM    KUK ->ALM  e= 669.23  x= 669.76
+  Block ALM-KPL    ALM ->KPL  e= 670.23  x= 671.01
+  Block KPL-KTV    KPL ->KTV  e= 671.01  x= 672.46
+  Block KTV-PDT    KTV ->PDT  e= 672.46  x= 672.98
+  Block KBM-TIU    KBM ->TIU  e= 672.98  x= 673.76
+  Block TIU-ULM    TIU ->ULM  e= 673.76  x= 674.24
+  Block ULM-CHE    ULM ->CHE  e= 674.24  x= 674.91
+  Block CHE-DUSI   CHE ->DUSI e= 674.91  x= 675.94
+
+Schedule for F_ACTRKSNK09082025124138:
+  Block PUN-NWP    PUN ->NWP  e=  95.00  x=  96.09
+  Block NWP-KBM    NWP ->KBM  e=  96.09  x=  96.93
+  Block KUK-ALM    KUK ->ALM  e=  96.93  x=  97.46
+  Block ALM-KPL    ALM ->KPL  e=  97.46  x=  98.23
+  Block KPL-KTV    KPL ->KTV  e=  98.23  x=  99.68
+  Block KTV-PDT    KTV ->PDT  e= 665.94  x= 666.46
+
+Schedule for F_ACTRKSNK10082025123252:
+  Block PUN-NWP    PUN ->NWP  e= 718.91  x= 720.00
+
+Schedule for F_ACTRKSNK18082025104249:
+  Block PUN-NWP    PUN ->NWP  e= 201.09  x= 202.19
+  Block NWP-KBM    NWP ->KBM  e= 202.19  x= 203.03
+  Block KBM-TIU    KBM ->TIU  e= 203.03  x= 203.81
+  Block TIU-ULM    TIU ->ULM  e= 208.68  x= 209.16
+  Block ULM-CHE    ULM ->CHE  e= 209.35  x= 210.02
+  Block CHE-DUSI   CHE ->DUSI e= 214.04  x= 215.07
+  Block DUSI-PDU   DUSI->PDU  e= 215.07  x= 215.77
+  Block CPP-GVI    CPP ->GVI  e= 217.15  x= 218.11
+  Block GVI-NML    GVI ->NML  e= 218.11  x= 218.47
+  Block NML-VZM    NML ->VZM  e= 220.36  x= 223.23
+  Block VZM-KUK    VZM ->KUK  e= 223.23  x= 223.76
+  Block KUK-ALM    KUK ->ALM  e= 223.76  x= 224.28
+  Block ALM-KPL    ALM ->KPL  e= 224.28  x= 225.06
+  Block KPL-KTV    KPL ->KTV  e= 657.97  x= 659.41
+  Block KTV-PDT    KTV ->PDT  e= 659.41  x= 659.94
+
+Schedule for F_ACTRMGPV02082025090338:
+  Block TIU-ULM    TIU ->ULM  e= 203.20  x= 203.68
+  Block ULM-CHE    ULM ->CHE  e= 203.68  x= 204.35
+  Block CHE-DUSI   CHE ->DUSI e= 208.02  x= 209.04
+  Block DUSI-PDU   DUSI->PDU  e= 209.04  x= 209.75
+  Block PDU-SGDM   PDU ->SGDM e= 209.75  x= 210.19
+  Block SGDM-CPP   SGDM->CPP  e= 210.19  x= 211.18
+  Block CPP-GVI    CPP ->GVI  e= 211.18  x= 212.15
+  Block GVI-NML    GVI ->NML  e= 212.15  x= 212.50
+  Block NML-VZM    NML ->VZM  e= 212.50  x= 215.36
+  Block VZM-KUK    VZM ->KUK  e= 215.36  x= 215.89
+  Block KUK-ALM    KUK ->ALM  e= 215.89  x= 216.42
+  Block KPL-KTV    KPL ->KTV  e= 216.42  x= 217.87
+  Block KTV-PDT    KTV ->PDT  e= 217.87  x= 653.41
+
+Schedule for F_ACTRMGPV06082025102639:
+  Block GTLM-VZM   GTLM->VZM  e= 175.00  x= 177.51
+  Block VZM-KUK    VZM ->KUK  e= 204.73  x= 205.26
+
+Schedule for F_ACTRMGPV07082025123627:
+  Block PUN-NWP    PUN ->NWP  e= 195.00  x= 196.09
+  Block NWP-KBM    NWP ->KBM  e= 196.09  x= 196.93
+  Block KBM-TIU    KBM ->TIU  e= 196.93  x= 197.72
+  Block TIU-ULM    TIU ->ULM  e= 197.72  x= 198.20
+  Block VZM-KUK    VZM ->KUK  e= 198.20  x= 198.73
+  Block KUK-ALM    KUK ->ALM  e= 198.73  x= 199.26
+  Block ALM-KPL    ALM ->KPL  e= 199.26  x= 200.03
+  Block KPL-KTV    KPL ->KTV  e= 200.03  x= 201.48
+  Block KTV-PDT    KTV ->PDT  e= 201.48  x= 202.00
+  Block CHE-DUSI   CHE ->DUSI e= 202.00  x= 203.02
+  Block DUSI-PDU   DUSI->PDU  e= 203.02  x= 203.73
+  Block PDU-SGDM   PDU ->SGDM e= 203.73  x= 204.17
+  Block SGDM-CPP   SGDM->CPP  e= 204.17  x= 205.16
