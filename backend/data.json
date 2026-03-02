@@ -1,0 +1,218 @@
+{
+  "metadata": {
+    "corridor_name": "Mumbai - Pune Ghat Section Corridor",
+    "description": "Critical mixed-use corridor connecting the port city of Mumbai to the inland industrial hub of Pune via the steep Bhor Ghats. Features heavy commuter traffic and freight movement.",
+    "reference_time": "2025-10-01T06:00:00"
+  },
+  "stations": [
+    { "id": "CSMT", "name": "Mumbai CSMT",      "distance_km": 0.0,   "has_loop": false },
+    { "id": "DR",   "name": "Dadar Central",    "distance_km": 9.0,   "has_loop": false },
+    { "id": "TNA",  "name": "Thane",            "distance_km": 34.0,  "has_loop": true  },
+    { "id": "KYN",  "name": "Kalyan Junction",  "distance_km": 54.0,  "has_loop": true  },
+    { "id": "KJT",  "name": "Karjat Junction",  "distance_km": 100.0, "has_loop": true  },
+    { "id": "KAD",  "name": "Khandala",         "distance_km": 124.0, "has_loop": true  },
+    { "id": "LNL",  "name": "Lonavala",         "distance_km": 128.0, "has_loop": true  },
+    { "id": "TGN",  "name": "Talegaon",         "distance_km": 158.0, "has_loop": true  },
+    { "id": "SVJR", "name": "Shivajinagar",     "distance_km": 188.0, "has_loop": false },
+    { "id": "PUNE", "name": "Pune Junction",    "distance_km": 192.0, "has_loop": false }
+  ],
+  "blocks": [
+    {
+      "id": "BLK_1",
+      "from": "CSMT",
+      "to": "DR",
+      "length_km": 9.0,
+      "line_type": "quadruple",
+      "signalling": "ABS",
+      "headway_min": 3
+    },
+    {
+      "id": "BLK_2",
+      "from": "DR",
+      "to": "TNA",
+      "length_km": 25.0,
+      "line_type": "quadruple",
+      "signalling": "ABS",
+      "headway_min": 3
+    },
+    {
+      "id": "BLK_3",
+      "from": "TNA",
+      "to": "KYN",
+      "length_km": 20.0,
+      "line_type": "quadruple",
+      "signalling": "ABS",
+      "headway_min": 3
+    },
+    {
+      "id": "BLK_4",
+      "from": "KYN",
+      "to": "KJT",
+      "length_km": 46.0,
+      "line_type": "double",
+      "signalling": "ABS",
+      "headway_min": 5
+    },
+    {
+      "id": "BLK_5",
+      "from": "KJT",
+      "to": "KAD",
+      "length_km": 24.0,
+      "line_type": "triple",
+      "signalling": "ABS",
+      "headway_min": 8,
+      "notes": "Ghat Section - Banker Attachment"
+    },
+    {
+      "id": "BLK_6",
+      "from": "KAD",
+      "to": "LNL",
+      "length_km": 4.0,
+      "line_type": "double",
+      "signalling": "ABS",
+      "headway_min": 5
+    },
+    {
+      "id": "BLK_7",
+      "from": "LNL",
+      "to": "TGN",
+      "length_km": 30.0,
+      "line_type": "double",
+      "signalling": "ABS",
+      "headway_min": 5
+    },
+    {
+      "id": "BLK_8",
+      "from": "TGN",
+      "to": "SVJR",
+      "length_km": 30.0,
+      "line_type": "double",
+      "signalling": "ABS",
+      "headway_min": 4
+    },
+    {
+      "id": "BLK_9",
+      "from": "SVJR",
+      "to": "PUNE",
+      "length_km": 4.0,
+      "line_type": "double",
+      "signalling": "ABS",
+      "headway_min": 4
+    }
+  ],
+  "section_speed_profiles": {
+    "EMU_LOCAL": {
+      "main_speed_kmh": 100,
+      "loop_speed_kmh": 30
+    },
+    "MAIL_EXPRESS": {
+      "main_speed_kmh": 110,
+      "loop_speed_kmh": 30
+    },
+    "VANDE_BHARAT": {
+      "main_speed_kmh": 130,
+      "loop_speed_kmh": 50
+    },
+    "FREIGHT": {
+      "main_speed_kmh": 75,
+      "loop_speed_kmh": 15
+    }
+  },
+  "dwell_profiles": {
+    "PASSENGER_OPS": {
+      "default_dwell_min": 2,
+      "station_specific": {
+        "CSMT": 15,
+        "KYN": 5,
+        "PUNE": 10
+      }
+    },
+    "GHAT_OPS": {
+      "default_dwell_min": 0,
+      "station_specific": {
+        "KJT": 10,
+        "LNL": 5
+      }
+    }
+  },
+  "trains": [
+    {
+      "id": "12123",
+      "category": "MAIL_EXPRESS",
+      "name": "Deccan Queen",
+      "direction": "UP",
+      "origin": "CSMT",
+      "destination": "PUNE",
+      "scheduled_departure": "17:10",
+      "scheduled_arrival": "20:25",
+      "max_delay_min": 10,
+      "route_stations": ["CSMT", "KJT", "LNL", "SVJR", "PUNE"]
+    },
+    {
+      "id": "22223",
+      "category": "VANDE_BHARAT",
+      "name": "Mumbai-Solapur VB",
+      "direction": "UP",
+      "origin": "CSMT",
+      "destination": "PUNE",
+      "scheduled_departure": "16:05",
+      "scheduled_arrival": "19:10",
+      "max_delay_min": 5,
+      "route_stations": ["CSMT", "DR", "TNA", "KYN", "LNL", "PUNE"]
+    },
+    {
+      "id": "95001",
+      "category": "EMU_LOCAL",
+      "name": "Karjat Fast Local",
+      "direction": "UP",
+      "origin": "CSMT",
+      "destination": "KJT",
+      "scheduled_departure": "17:30",
+      "scheduled_arrival": "19:15",
+      "max_delay_min": 3,
+      "route_stations": ["CSMT", "DR", "TNA", "KYN", "KJT"]
+    },
+    {
+      "id": "11008",
+      "category": "MAIL_EXPRESS",
+      "name": "Deccan Express",
+      "direction": "DOWN",
+      "origin": "PUNE",
+      "destination": "CSMT",
+      "scheduled_departure": "15:15",
+      "scheduled_arrival": "19:05",
+      "max_delay_min": 10,
+      "route_stations": ["PUNE", "SVJR", "TGN", "LNL", "KAD", "KJT", "KYN", "TNA", "DR", "CSMT"]
+    },
+    {
+      "id": "BOXN_1",
+      "category": "FREIGHT",
+      "name": "JNPT Container Rake",
+      "direction": "UP",
+      "origin": "KYN",
+      "destination": "PUNE",
+      "earliest_departure": "14:00",
+      "priority": 3,
+      "route_stations": ["KYN", "KJT", "LNL", "PUNE"]
+    },
+    {
+      "id": "BCN_2",
+      "category": "FREIGHT",
+      "name": "Cement Rake",
+      "direction": "DOWN",
+      "origin": "PUNE",
+      "destination": "KYN",
+      "earliest_departure": "16:30",
+      "priority": 3,
+      "route_stations": ["PUNE", "LNL", "KJT", "KYN"]
+    }
+  ],
+  "what_if_parameters": {
+    "allow_new_loops": true,
+    "allow_headway_change": true,
+    "allow_speed_change": true,
+    "allow_IBS_insertion": true,
+    "allow_route_change": true,
+    "infrastructure_maintenance_window": "01:00-04:00"
+  }
+}

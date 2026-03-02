@@ -1,0 +1,44 @@
+# Docker Compose for Railway Time-Distance Graph API
+# ===================================================
+
+version: '3.8'
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: railway-graph-api
+    ports:
+      - "8000:8000"
+    environment:
+      - APP_NAME=Railway Time-Distance Graph API
+      - DEBUG=false
+      - LOG_LEVEL=INFO
+    volumes:
+      - ./data.json:/app/data.json:ro
+      - ./data1.json:/app/data1.json:ro
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+  # Optional: Development service with hot reload
+  api-dev:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: railway-graph-api-dev
+    ports:
+      - "8001:8000"
+    environment:
+      - DEBUG=true
+      - LOG_LEVEL=DEBUG
+    volumes:
+      - .:/app
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+    profiles:
+      - dev

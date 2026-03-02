@@ -1,0 +1,472 @@
+{
+  "metadata": {
+    "network_name": "Mumbai-Pune Corridor",
+    "reference_time": "2025-01-15T05:30:00",
+    "timezone": "Asia/Kolkata"
+  },
+  
+  "stations": [
+    {
+      "station_id": "CSTM",
+      "station_name": "Mumbai CST",
+      "distance_from_origin_km": 0.0,
+      "station_type": "major_junction",
+      "platforms": 18,
+      "can_cross": true,
+      "has_loop": false
+    },
+    {
+      "station_id": "KYN",
+      "station_name": "Kalyan Junction",
+      "distance_from_origin_km": 54.3,
+      "station_type": "junction",
+      "platforms": 7,
+      "can_cross": true,
+      "has_loop": true
+    },
+    {
+      "station_id": "KJT",
+      "station_name": "Karjat",
+      "distance_from_origin_km": 89.6,
+      "station_type": "intermediate",
+      "platforms": 4,
+      "can_cross": true,
+      "has_loop": true
+    },
+    {
+      "station_id": "LNL",
+      "station_name": "Lonavala",
+      "distance_from_origin_km": 125.4,
+      "station_type": "junction",
+      "platforms": 5,
+      "can_cross": true,
+      "has_loop": true
+    },
+    {
+      "station_id": "PUNE",
+      "station_name": "Pune Junction",
+      "distance_from_origin_km": 192.7,
+      "station_type": "major_junction",
+      "platforms": 6,
+      "can_cross": true,
+      "has_loop": true
+    }
+  ],
+  
+  "block_sections": [
+    {
+      "block_id": "BLK_CSTM_KYN",
+      "from_station": "CSTM",
+      "to_station": "KYN",
+      "length_km": 54.3,
+      "number_of_lines": 4,
+      "line_type": "quadruple_line",
+      "block_boundaries": [
+        {"boundary_id": "CSTM_OUT", "distance_km": 0.0},
+        {"boundary_id": "BLK_M1", "distance_km": 18.2},
+        {"boundary_id": "BLK_M2", "distance_km": 36.8},
+        {"boundary_id": "KYN_IN", "distance_km": 54.3}
+      ]
+    },
+    {
+      "block_id": "BLK_KYN_KJT",
+      "from_station": "KYN",
+      "to_station": "KJT",
+      "length_km": 35.3,
+      "number_of_lines": 2,
+      "line_type": "double_line",
+      "block_boundaries": [
+        {"boundary_id": "KYN_OUT", "distance_km": 54.3},
+        {"boundary_id": "BLK_M3", "distance_km": 71.5},
+        {"boundary_id": "KJT_IN", "distance_km": 89.6}
+      ]
+    },
+    {
+      "block_id": "BLK_KJT_LNL",
+      "from_station": "KJT",
+      "to_station": "LNL",
+      "length_km": 35.8,
+      "number_of_lines": 2,
+      "line_type": "double_line",
+      "block_boundaries": [
+        {"boundary_id": "KJT_OUT", "distance_km": 89.6},
+        {"boundary_id": "BLK_M4", "distance_km": 107.8},
+        {"boundary_id": "LNL_IN", "distance_km": 125.4}
+      ]
+    },
+    {
+      "block_id": "BLK_LNL_PUNE",
+      "from_station": "LNL",
+      "to_station": "PUNE",
+      "length_km": 67.3,
+      "number_of_lines": 2,
+      "line_type": "double_line",
+      "block_boundaries": [
+        {"boundary_id": "LNL_OUT", "distance_km": 125.4},
+        {"boundary_id": "BLK_M5", "distance_km": 158.2},
+        {"boundary_id": "PUNE_IN", "distance_km": 192.7}
+      ]
+    }
+  ],
+  
+  "signalling_system": {
+    "system_type": "Multi-Aspect Color Light",
+    "aspects": ["Red", "Yellow", "Double_Yellow", "Green"],
+    "block_sections": [
+      {
+        "block_id": "BLK_CSTM_KYN",
+        "signalling_type": "Automatic Block Signalling",
+        "minimum_headway_minutes": 2.5,
+        "approach_locking_seconds": 90
+      },
+      {
+        "block_id": "BLK_KYN_KJT",
+        "signalling_type": "Automatic Block Signalling",
+        "minimum_headway_minutes": 4.0,
+        "approach_locking_seconds": 120
+      },
+      {
+        "block_id": "BLK_KJT_LNL",
+        "signalling_type": "Automatic Block Signalling",
+        "minimum_headway_minutes": 4.5,
+        "approach_locking_seconds": 135,
+        "note": "Ghat section with steep gradients"
+      },
+      {
+        "block_id": "BLK_LNL_PUNE",
+        "signalling_type": "Automatic Block Signalling",
+        "minimum_headway_minutes": 3.5,
+        "approach_locking_seconds": 120
+      }
+    ]
+  },
+  
+  "section_speeds": {
+    "speed_restrictions": [
+      {
+        "block_id": "BLK_CSTM_KYN",
+        "passenger_max_kmh": 105,
+        "freight_max_kmh": 70,
+        "emu_max_kmh": 100,
+        "permanent_restrictions": [
+          {
+            "from_km": 0.0,
+            "to_km": 8.0,
+            "speed_kmh": 50,
+            "reason": "Dense urban area with multiple level crossings"
+          },
+          {
+            "from_km": 42.0,
+            "to_km": 48.5,
+            "speed_kmh": 80,
+            "reason": "Curved alignment near Dombivli"
+          }
+        ]
+      },
+      {
+        "block_id": "BLK_KYN_KJT",
+        "passenger_max_kmh": 110,
+        "freight_max_kmh": 65,
+        "emu_max_kmh": 100
+      },
+      {
+        "block_id": "BLK_KJT_LNL",
+        "passenger_max_kmh": 75,
+        "freight_max_kmh": 50,
+        "emu_max_kmh": 70,
+        "note": "Ghat section - steep gradient 1 in 37",
+        "permanent_restrictions": [
+          {
+            "from_km": 95.0,
+            "to_km": 120.0,
+            "speed_kmh": 50,
+            "reason": "Steep uphill gradient and multiple tunnels"
+          }
+        ]
+      },
+      {
+        "block_id": "BLK_LNL_PUNE",
+        "passenger_max_kmh": 140,
+        "freight_max_kmh": 80,
+        "emu_max_kmh": 120
+      }
+    ]
+  },
+  
+  "passenger_schedule": {
+    "trains": [
+      {
+        "train_number": "12123",
+        "train_name": "Deccan Queen",
+        "train_type": "Superfast",
+        "direction": "UP",
+        "days_of_operation": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+        "schedule": [
+          {
+            "station_code": "CSTM",
+            "arrival": null,
+            "departure": "05:30:00",
+            "halt_minutes": 0,
+            "platform": 6
+          },
+          {
+            "station_code": "KYN",
+            "arrival": "06:15:00",
+            "departure": "06:17:00",
+            "halt_minutes": 2,
+            "platform": 3
+          },
+          {
+            "station_code": "KJT",
+            "arrival": "06:44:00",
+            "departure": "06:46:00",
+            "halt_minutes": 2,
+            "platform": 2
+          },
+          {
+            "station_code": "LNL",
+            "arrival": "07:22:00",
+            "departure": "07:24:00",
+            "halt_minutes": 2,
+            "platform": 1
+          },
+          {
+            "station_code": "PUNE",
+            "arrival": "08:35:00",
+            "departure": null,
+            "halt_minutes": 0,
+            "platform": 2
+          }
+        ]
+      },
+      {
+        "train_number": "96701",
+        "train_name": "Local EMU",
+        "train_type": "Passenger",
+        "direction": "UP",
+        "days_of_operation": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+        "schedule": [
+          {
+            "station_code": "CSTM",
+            "arrival": null,
+            "departure": "05:45:00",
+            "halt_minutes": 0,
+            "platform": 12
+          },
+          {
+            "station_code": "KYN",
+            "arrival": "06:35:00",
+            "departure": "06:37:00",
+            "halt_minutes": 2,
+            "platform": 5
+          },
+          {
+            "station_code": "KJT",
+            "arrival": "07:08:00",
+            "departure": null,
+            "halt_minutes": 0,
+            "platform": 4
+          }
+        ]
+      },
+      {
+        "train_number": "12127",
+        "train_name": "Pragati Express",
+        "train_type": "Premium",
+        "direction": "UP",
+        "days_of_operation": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+        "schedule": [
+          {
+            "station_code": "CSTM",
+            "arrival": null,
+            "departure": "06:30:00",
+            "halt_minutes": 0,
+            "platform": 8
+          },
+          {
+            "station_code": "KYN",
+            "arrival": "07:13:00",
+            "departure": "07:15:00",
+            "halt_minutes": 2,
+            "platform": 2
+          },
+          {
+            "station_code": "KJT",
+            "arrival": "07:40:00",
+            "departure": "07:42:00",
+            "halt_minutes": 2,
+            "platform": 1
+          },
+          {
+            "station_code": "LNL",
+            "arrival": "08:15:00",
+            "departure": "08:17:00",
+            "halt_minutes": 2,
+            "platform": 3
+          },
+          {
+            "station_code": "PUNE",
+            "arrival": "09:20:00",
+            "departure": null,
+            "halt_minutes": 0,
+            "platform": 4
+          }
+        ]
+      },
+      {
+        "train_number": "12124",
+        "train_name": "Deccan Queen (Return)",
+        "train_type": "Superfast",
+        "direction": "DOWN",
+        "days_of_operation": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+        "schedule": [
+          {
+            "station_code": "PUNE",
+            "arrival": null,
+            "departure": "17:10:00",
+            "halt_minutes": 0,
+            "platform": 3
+          },
+          {
+            "station_code": "LNL",
+            "arrival": "18:20:00",
+            "departure": "18:22:00",
+            "halt_minutes": 2,
+            "platform": 2
+          },
+          {
+            "station_code": "KJT",
+            "arrival": "18:58:00",
+            "departure": "19:00:00",
+            "halt_minutes": 2,
+            "platform": 3
+          },
+          {
+            "station_code": "KYN",
+            "arrival": "19:28:00",
+            "departure": "19:30:00",
+            "halt_minutes": 2,
+            "platform": 6
+          },
+          {
+            "station_code": "CSTM",
+            "arrival": "20:15:00",
+            "departure": null,
+            "halt_minutes": 0,
+            "platform": 11
+          }
+        ]
+      }
+    ]
+  },
+  
+  "freight_historical_data": {
+    "trains": [
+      {
+        "train_number": "51234",
+        "train_name": "Steel Freight",
+        "commodity": "Steel",
+        "weight_tonnes": 5200,
+        "wagons": 62,
+        "locomotive_type": "WAG-12",
+        "priority": "Medium",
+        "typical_path": ["CSTM", "KYN", "KJT", "LNL", "PUNE"],
+        "historical_runs": [
+          {
+            "date": "2025-01-10",
+            "origin_departure": "22:15:00",
+            "actual_timings": [
+              {"station": "CSTM", "departure": "22:15:00"},
+              {"station": "KYN", "arrival": "23:20:00", "departure": "23:25:00", "delay_minutes": 8},
+              {"station": "KJT", "arrival": "00:15:00", "departure": "00:22:00", "delay_minutes": 5, "reason": "Crew change"},
+              {"station": "LNL", "arrival": "01:45:00", "departure": "01:58:00", "delay_minutes": 18, "reason": "Banker engine attachment"},
+              {"station": "PUNE", "arrival": "04:20:00", "delay_minutes": 12}
+            ],
+            "total_delay_minutes": 43,
+            "crew_change_at": ["KJT"]
+          },
+          {
+            "date": "2025-01-11",
+            "origin_departure": "22:20:00",
+            "actual_timings": [
+              {"station": "CSTM", "departure": "22:20:00"},
+              {"station": "KYN", "arrival": "23:22:00", "departure": "23:24:00", "delay_minutes": 4},
+              {"station": "KJT", "arrival": "00:17:00", "departure": "00:28:00", "delay_minutes": 0, "reason": "Crew change"},
+              {"station": "LNL", "arrival": "01:52:00", "departure": "02:07:00", "delay_minutes": 15, "reason": "Banker engine"},
+              {"station": "PUNE", "arrival": "04:28:00", "delay_minutes": 8}
+            ],
+            "total_delay_minutes": 27,
+            "crew_change_at": ["KJT"]
+          },
+          {
+            "date": "2025-01-12",
+            "origin_departure": "22:30:00",
+            "actual_timings": [
+              {"station": "CSTM", "departure": "22:30:00"},
+              {"station": "KYN", "arrival": "23:35:00", "departure": "23:38:00", "delay_minutes": 6},
+              {"station": "KJT", "arrival": "00:25:00", "departure": "00:32:00", "delay_minutes": 2},
+              {"station": "LNL", "arrival": "02:00:00", "departure": "02:12:00", "delay_minutes": 15, "reason": "Banker engine attachment"},
+              {"station": "PUNE", "arrival": "04:38:00", "delay_minutes": 10}
+            ],
+            "total_delay_minutes": 33,
+            "crew_change_at": ["KJT"]
+          }
+        ],
+        "average_section_times_minutes": {
+          "CSTM-KYN": 64.3,
+          "KYN-KJT": 55.7,
+          "KJT-LNL": 92.3,
+          "LNL-PUNE": 143.7
+        },
+        "typical_loop_stops": ["KYN", "LNL"],
+        "average_loop_detention_minutes": 16.0
+      },
+      {
+        "train_number": "51567",
+        "train_name": "Petroleum Freight",
+        "commodity": "Petroleum",
+        "weight_tonnes": 3800,
+        "wagons": 45,
+        "locomotive_type": "WAG-9H",
+        "priority": "High",
+        "typical_path": ["PUNE", "LNL", "KJT", "KYN", "CSTM"],
+        "historical_runs": [
+          {
+            "date": "2025-01-10",
+            "origin_departure": "21:30:00",
+            "actual_timings": [
+              {"station": "PUNE", "departure": "21:30:00"},
+              {"station": "LNL", "arrival": "23:45:00", "departure": "23:50:00", "delay_minutes": 5},
+              {"station": "KJT", "arrival": "00:58:00", "departure": "01:10:00", "delay_minutes": 0, "reason": "Loop hold for express"},
+              {"station": "KYN", "arrival": "01:42:00", "departure": "01:45:00", "delay_minutes": 3},
+              {"station": "CSTM", "arrival": "02:50:00", "delay_minutes": 6}
+            ],
+            "total_delay_minutes": 14,
+            "crew_change_at": []
+          },
+          {
+            "date": "2025-01-11",
+            "origin_departure": "21:45:00",
+            "actual_timings": [
+              {"station": "PUNE", "departure": "21:45:00"},
+              {"station": "LNL", "arrival": "23:58:00", "departure": "00:02:00", "delay_minutes": 2},
+              {"station": "KJT", "arrival": "01:08:00", "departure": "01:15:00", "delay_minutes": 0},
+              {"station": "KYN", "arrival": "01:48:00", "departure": "01:50:00", "delay_minutes": 0},
+              {"station": "CSTM", "arrival": "02:58:00", "delay_minutes": 4}
+            ],
+            "total_delay_minutes": 6,
+            "crew_change_at": []
+          }
+        ],
+        "average_section_times_minutes": {
+          "PUNE-LNL": 135.5,
+          "LNL-KJT": 65.5,
+          "KJT-KYN": 34.0,
+          "KYN-CSTM": 63.5
+        },
+        "typical_loop_stops": ["KJT"],
+        "average_loop_detention_minutes": 12.5
+      }
+    ]
+  }
+}

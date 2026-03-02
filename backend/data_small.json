@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "corridor_name": "Small Test Corridor",
+    "description": "A small subset of the original data for testing.",
+    "reference_time": "2025-01-01T06:00:00"
+  },
+  "stations": [
+    {
+      "id": "KPL",
+      "name": "KPL",
+      "distance_km": 7.74,
+      "has_loop": false
+    },
+    {
+      "id": "ALM",
+      "name": "ALM",
+      "distance_km": 16.97,
+      "has_loop": false
+    },
+    {
+      "id": "KUK",
+      "name": "KUK",
+      "distance_km": 24.08,
+      "has_loop": false
+    },
+    {
+      "id": "VZM",
+      "name": "VZM",
+      "distance_km": 34.73,
+      "has_loop": true
+    },
+    {
+      "id": "NML",
+      "name": "NML",
+      "distance_km": 46.47,
+      "has_loop": false
+    },
+    {
+      "id": "GVI",
+      "name": "GVI",
+      "distance_km": 58.8,
+      "has_loop": false
+    },
+    {
+      "id": "CPP",
+      "name": "CPP",
+      "distance_km": 65.37,
+      "has_loop": false
+    },
+    {
+      "id": "BTVA",
+      "name": "BTVA",
+      "distance_km": 69.8,
+      "has_loop": false
+    },
+    {
+      "id": "SGDM",
+      "name": "SGDM",
+      "distance_km": 78.64,
+      "has_loop": true
+    },
+    {
+      "id": "PDU",
+      "name": "PDU",
+      "distance_km": 88.71,
+      "has_loop": false
+    }
+  ],
+  "trains": [
+    {
+      "id": "EXP_101",
+      "category": "MAIL_EXPRESS",
+      "name": "KPL-PDU Express",
+      "direction": "UP",
+      "origin": "KPL",
+      "destination": "PDU",
+      "scheduled_departure": "08:00",
+      "scheduled_arrival": "09:30",
+      "max_delay_min": 5,
+      "route_stations": [
+        "KPL",
+        "ALM",
+        "KUK",
+        "VZM",
+        "NML",
+        "GVI",
+        "CPP",
+        "BTVA",
+        "SGDM",
+        "PDU"
+      ]
+    },
+    {
+      "id": "LOC_202",
+      "category": "PASSENGER",
+      "name": "PDU-KPL Local",
+      "direction": "DOWN",
+      "origin": "PDU",
+      "destination": "KPL",
+      "scheduled_departure": "08:30",
+      "scheduled_arrival": "10:00",
+      "max_delay_min": 2,
+      "route_stations": [
+        "PDU",
+        "SGDM",
+        "BTVA",
+        "CPP",
+        "GVI",
+        "NML",
+        "VZM",
+        "KUK",
+        "ALM",
+        "KPL"
+      ]
+    },
+    {
+      "id": "FRT_303",
+      "category": "FREIGHT",
+      "name": "Goods Train",
+      "direction": "UP",
+      "origin": "ALM",
+      "destination": "SGDM",
+      "scheduled_departure": "09:00",
+      "max_delay_min": 15,
+      "route_stations": [
+        "ALM",
+        "KUK",
+        "VZM",
+        "NML",
+        "GVI",
+        "CPP",
+        "BTVA",
+        "SGDM"
+      ]
+    }
+  ]
+}
